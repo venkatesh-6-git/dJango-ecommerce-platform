@@ -33,7 +33,7 @@ models={
 
 def add_to_wishlist(request, product_type, product_id):
     Whishlist.objects.get_or_create(
-        user=request.user,
+    
         product_type=product_type,
         product_id=product_id
     )
@@ -43,7 +43,7 @@ def add_to_wishlist(request, product_type, product_id):
 
 
 def view_wishlist(request):
-    wishlist_items = Whishlist.objects.filter(user=request.user)
+    wishlist_items = Whishlist.objects.all()
     data = []
 
     for item in wishlist_items:
@@ -69,8 +69,7 @@ def view_wishlist(request):
 def remove_from_wishlist(request, wishlist_id):
     item = get_object_or_404(
         Whishlist,
-        id=wishlist_id,
-        user=request.user
+        id=wishlist_id
     )
     item.delete()
 
@@ -96,13 +95,13 @@ def remove_from_wishlist(request, wishlist_id):
 
 def add_cart(request,product_id,product_type):
 
-    cart_data=AddToCart.objects.filter(user=request.user,product_id=product_id,product_type=product_type).first()
+    cart_data=AddToCart.objects.filter(product_id=product_id,product_type=product_type).first()
 
     if cart_data:
         cart_data.product_quantity+=1
         cart_data.save()
     else:
-        AddToCart.objects.create(user=request.user,product_id=product_id,product_type=product_type,product_quantity=1)
+        AddToCart.objects.create(product_id=product_id,product_type=product_type,product_quantity=1)
 
     return redirect('view_cart')
 
@@ -114,7 +113,7 @@ def add_cart(request,product_id,product_type):
 def view_cart(request):
     data=[]
     total=0
-    customer_data=AddToCart.objects.filter(user=request.user)
+    customer_data=AddToCart.objects.all()
 
     for i in customer_data:
         model,price_field,name_field,image_field= models[i.product_type]
@@ -136,23 +135,22 @@ def view_cart(request):
 
 
 def increase_quantity(request,cart_id):
-    item=get_object_or_404(AddToCart,id=cart_id,user=request.user)
+    item=get_object_or_404(AddToCart,id=cart_id)
     item.product_quantity+=1
     item.save()
     return redirect('view_cart')
 
 
 def decrease_quantity(request,cart_id):
-    item=get_object_or_404(AddToCart,id=cart_id,user=request.user)
+    item=get_object_or_404(AddToCart,id=cart_id)
 
     if item.product_quantity>1:
         item.product_quantity -=1
         item.save()
     return redirect('view_cart')
 
-@login_required
 def remove_cart(request,cart_id):
-    item=get_object_or_404(AddToCart,id=cart_id,user=request.user)
+    item=get_object_or_404(AddToCart,id=cart_id)
     item.delete()
     return redirect('view_cart')
 

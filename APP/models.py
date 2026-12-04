@@ -7,7 +7,7 @@ from django.contrib.auth.models import User
 
   
 class AddToCart(models.Model):
-    user=models.ForeignKey(User,on_delete=models.CASCADE)
+    # user=models.ForeignKey(User,on_delete=models.CASCADE)
     product_id=models.IntegerField()
     product_type=models.CharField(max_length=200)
     product_quantity=models.PositiveBigIntegerField(default=1)
@@ -17,7 +17,7 @@ class AddToCart(models.Model):
 
 
 class Whishlist(models.Model):
-    user=models.ForeignKey(User,on_delete=models.CASCADE)
+    # user=models.ForeignKey(User,on_delete=models.CASCADE)
     product_id=models.IntegerField()
     product_type=models.CharField(max_length=200)
 

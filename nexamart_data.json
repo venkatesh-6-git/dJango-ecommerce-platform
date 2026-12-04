@@ -1,0 +1,6488 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$vwMznnclWl9XqfqjCXR46X$Aba6ap6RXFoVSh/Ew6T0Onk+ajJTuNAYMVUGXZYFQxs=",
+    "last_login": "2026-10-27T13:14:37.624Z",
+    "is_superuser": true,
+    "username": "venkatesh",
+    "first_name": "",
+    "last_name": "",
+    "email": "venkatesh.lekkala6@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-10-19T06:17:54.694Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$1birhtN0vucBABPIUp5VP5$YRLjkRV5mvDfQSa8dAKbcdn0qJ/8qM+Z7RloLA7rdTI=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "hardy",
+    "first_name": "",
+    "last_name": "",
+    "email": "hardy@gamil.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-27T07:05:59.339Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$9IyLqOvKnVuhAzdab2ozGI$D+b3VhYiGvWpkyVSMWTBKMbeCVeenaWCMMbLLghZiDM=",
+    "last_login": "2026-10-27T11:07:48.383Z",
+    "is_superuser": false,
+    "username": "hamza",
+    "first_name": "",
+    "last_name": "",
+    "email": "hamza@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-27T11:03:51.338Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$32kXLkoR5016o9tQ7OdmGT$nI14yVVdgYBW12s7XaqS8Pwoa+5nZnbQG4RnnTKlyKg=",
+    "last_login": "2026-10-27T11:08:35.870Z",
+    "is_superuser": false,
+    "username": "a",
+    "first_name": "",
+    "last_name": "",
+    "email": "a@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-27T11:08:06.442Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$YgdLpRIo0rq292qD6psvwx$EprhFJOmxhUfyS7qDFLWoUbHZxE7dF4RirjkHW9xqjU=",
+    "last_login": "2026-10-27T12:02:24.981Z",
+    "is_superuser": false,
+    "username": "shahid",
+    "first_name": "",
+    "last_name": "",
+    "email": "venkatesh.fluency@gamil.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-27T12:01:58.796Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$S14U4rR556MYxXf8Q28uUQ$+Qap0fMwy+q7+b/E0W8zUq7rezMq8IILiqF+A46sCFQ=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "aa",
+    "first_name": "",
+    "last_name": "",
+    "email": "hamza@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-27T13:02:37.718Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$oADQjdT8VR5I68s8m84qVs$zL/mKWmfzVgUHd3K9/iT7IJGke8VC0/a/iMHwH/vD/Y=",
+    "last_login": "2026-10-27T13:04:48.850Z",
+    "is_superuser": false,
+    "username": "oct",
+    "first_name": "",
+    "last_name": "",
+    "email": "oct@gamil.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-27T13:04:17.881Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$gNJ7LCBrFKL4JTRxmX8xEQ$JYp+940cP5B8u8uueMw6m9uA7IW6O8jszVZsCkGn+Gk=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "nov",
+    "first_name": "",
+    "last_name": "",
+    "email": "nova@gamil.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-27T13:05:13.863Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$D93YS8OYViySLin9zIXM6q$nBRdy+4G/NXT9uxIn9DYlRcvRVeDUVUDor5/Lmyw0fw=",
+    "last_login": "2026-10-27T13:12:57.375Z",
+    "is_superuser": false,
+    "username": "fuck",
+    "first_name": "",
+    "last_name": "",
+    "email": "fuck@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-27T13:12:16.913Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$10nva5JW43UolJSArHA65p$Ol/YARgPiRFVMOEUzt2XpM4Ja+gzmApRPrZ8pMrfbp4=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "hell",
+    "first_name": "",
+    "last_name": "",
+    "email": "hell@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-27T13:13:15.274Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$p8XeQBxtkJ24ys1esvRvHO$zI8UpTCa7Tuj0f1u+R981BE+3gBCsThYw6//l/ZHvic=",
+    "last_login": "2026-10-29T06:07:06.302Z",
+    "is_superuser": false,
+    "username": "jaskeerath",
+    "first_name": "",
+    "last_name": "",
+    "email": "jaskeerath@gamil.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-29T06:06:50.363Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$eKG8I4heXJeCXogm3izvCC$ZiAMKn2p+cqNHtt2mXCno55D84fLnd2lL/lA/FnFes0=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "timon",
+    "first_name": "",
+    "last_name": "",
+    "email": "timon@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-29T06:32:37.916Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$Ys6LeViNRDVVrPuw5L1qrU$udjGl7PCMq4CBYp4deUMecceMgPvuM4J9UCJB5b1Hrw=",
+    "last_login": "2026-10-31T08:59:08.220Z",
+    "is_superuser": false,
+    "username": "iqbal",
+    "first_name": "",
+    "last_name": "",
+    "email": "iqbal@gamil.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-31T08:58:20.975Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "77w2r7jwm4gbsq7b8pzv0gsxmf3vc276",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlnyrr-U9JzBWnsNDiBbipMq4u4QKQW0b2beJiKtS43rKHOcWJyFEqffLVF-lrYDflC7d5l7W-YpyV2RBx3y2rm8Lof7d1Bp1G_tmS0oMBmccZQVgdNsCLJlsAW0ocToC1pXbg7BWAzsdQjokAKgF-8P0TQ29A:1xIgjD:-cPndLgryhiLPIIzyWbUcmUnN2PzymCm6KhBO27uHSI",
+    "expire_date": "2026-11-02T06:20:11.261Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "ijhzmtyfb9mu2oe8gvtbtd2ab264b6be",
+  "fields": {
+    "session_data": ".eJxVjEsOAiEQBe_C2hAQegCX7ucMBLobGTVDMp-V8e5KMgvdvqp6LxHTvtW4r7zEicRFaCNOv2NO-OC5E7qn-dYktnlbpiy7Ig-6yrERP6-H-3dQ01p7DYUMaTAh8TkBWHKOKSgV0HlgVh5tQPKaGBF1znZgDX4w5gsKFPH-AB3mOKk:1xN4vc:eFaYxMCzKM9TmppdTAgv3-2ghgvAbmZCo7NHohozjtk",
+    "expire_date": "2026-11-14T08:59:08.352Z"
+  }
+},
+{
+  "model": "APP.addtocart",
+  "pk": 45,
+  "fields": {
+    "user": [
+      "venkatesh"
+    ],
+    "product_id": 4,
+    "product_type": "beauty",
+    "product_quantity": 1
+  }
+},
+{
+  "model": "APP.addtocart",
+  "pk": 46,
+  "fields": {
+    "user": [
+      "a"
+    ],
+    "product_id": 3,
+    "product_type": "furniture",
+    "product_quantity": 1
+  }
+},
+{
+  "model": "APP.addtocart",
+  "pk": 47,
+  "fields": {
+    "user": [
+      "a"
+    ],
+    "product_id": 21,
+    "product_type": "mobiles",
+    "product_quantity": 2
+  }
+},
+{
+  "model": "APP.addtocart",
+  "pk": 53,
+  "fields": {
+    "user": [
+      "shahid"
+    ],
+    "product_id": 24,
+    "product_type": "mobiles",
+    "product_quantity": 3
+  }
+},
+{
+  "model": "APP.addtocart",
+  "pk": 54,
+  "fields": {
+    "user": [
+      "venkatesh"
+    ],
+    "product_id": 2,
+    "product_type": "jeans",
+    "product_quantity": 2
+  }
+},
+{
+  "model": "APP.addtocart",
+  "pk": 55,
+  "fields": {
+    "user": [
+      "venkatesh"
+    ],
+    "product_id": 3,
+    "product_type": "rice_cooker",
+    "product_quantity": 1
+  }
+},
+{
+  "model": "APP.addtocart",
+  "pk": 58,
+  "fields": {
+    "user": [
+      "venkatesh"
+    ],
+    "product_id": 3,
+    "product_type": "furniture",
+    "product_quantity": 1
+  }
+},
+{
+  "model": "APP.addtocart",
+  "pk": 59,
+  "fields": {
+    "user": [
+      "jaskeerath"
+    ],
+    "product_id": 3,
+    "product_type": "furniture",
+    "product_quantity": 2
+  }
+},
+{
+  "model": "APP.addtocart",
+  "pk": 60,
+  "fields": {
+    "user": [
+      "jaskeerath"
+    ],
+    "product_id": 3,
+    "product_type": "shirt",
+    "product_quantity": 1
+  }
+},
+{
+  "model": "APP.addtocart",
+  "pk": 61,
+  "fields": {
+    "user": [
+      "jaskeerath"
+    ],
+    "product_id": 2,
+    "product_type": "jeans",
+    "product_quantity": 2
+  }
+},
+{
+  "model": "APP.addtocart",
+  "pk": 62,
+  "fields": {
+    "user": [
+      "jaskeerath"
+    ],
+    "product_id": 46,
+    "product_type": "laptops",
+    "product_quantity": 1
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "venkatesh"
+    ],
+    "product_id": 4,
+    "product_type": "Beauty"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "venkatesh"
+    ],
+    "product_id": 1,
+    "product_type": "Beauty"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "venkatesh"
+    ],
+    "product_id": 3,
+    "product_type": "Beauty"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 10,
+  "fields": {
+    "user": [
+      "venkatesh"
+    ],
+    "product_id": 21,
+    "product_type": "beauty"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 11,
+  "fields": {
+    "user": [
+      "venkatesh"
+    ],
+    "product_id": 23,
+    "product_type": "beauty"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 12,
+  "fields": {
+    "user": [
+      "venkatesh"
+    ],
+    "product_id": 22,
+    "product_type": "beauty"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 13,
+  "fields": {
+    "user": [
+      "venkatesh"
+    ],
+    "product_id": 23,
+    "product_type": "casula_shoes"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 22,
+  "fields": {
+    "user": [
+      "venkatesh"
+    ],
+    "product_id": 43,
+    "product_type": "laptop"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 25,
+  "fields": {
+    "user": [
+      "venkatesh"
+    ],
+    "product_id": 51,
+    "product_type": "laptop"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 29,
+  "fields": {
+    "user": [
+      "venkatesh"
+    ],
+    "product_id": 42,
+    "product_type": "laptop"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 30,
+  "fields": {
+    "user": [
+      "venkatesh"
+    ],
+    "product_id": 44,
+    "product_type": "laptop"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 37,
+  "fields": {
+    "user": [
+      "a"
+    ],
+    "product_id": 21,
+    "product_type": "mobiles"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 39,
+  "fields": {
+    "user": [
+      "shahid"
+    ],
+    "product_id": 42,
+    "product_type": "laptop"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 40,
+  "fields": {
+    "user": [
+      "shahid"
+    ],
+    "product_id": 43,
+    "product_type": "laptop"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 41,
+  "fields": {
+    "user": [
+      "shahid"
+    ],
+    "product_id": 44,
+    "product_type": "laptop"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 42,
+  "fields": {
+    "user": [
+      "shahid"
+    ],
+    "product_id": 51,
+    "product_type": "laptop"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 43,
+  "fields": {
+    "user": [
+      "shahid"
+    ],
+    "product_id": 22,
+    "product_type": "mobiles"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 44,
+  "fields": {
+    "user": [
+      "shahid"
+    ],
+    "product_id": 41,
+    "product_type": "laptops"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 45,
+  "fields": {
+    "user": [
+      "shahid"
+    ],
+    "product_id": 1,
+    "product_type": "shirt"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 47,
+  "fields": {
+    "user": [
+      "shahid"
+    ],
+    "product_id": 1,
+    "product_type": "beauty"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 48,
+  "fields": {
+    "user": [
+      "shahid"
+    ],
+    "product_id": 1,
+    "product_type": "formal_shoes"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 49,
+  "fields": {
+    "user": [
+      "shahid"
+    ],
+    "product_id": 22,
+    "product_type": "casual_shoes"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 62,
+  "fields": {
+    "user": [
+      "venkatesh"
+    ],
+    "product_id": 2,
+    "product_type": "shirt"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 68,
+  "fields": {
+    "user": [
+      "jaskeerath"
+    ],
+    "product_id": 3,
+    "product_type": "table"
+  }
+},
+{
+  "model": "APP.whishlist",
+  "pk": 69,
+  "fields": {
+    "user": [
+      "jaskeerath"
+    ],
+    "product_id": 21,
+    "product_type": "mobiles"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 41,
+  "fields": {
+    "laptop_name": "MOTOROLA Motobook 60 Full Metal",
+    "laptop_description": "Intel Core 5 Processor16 GB DDR5 RAM64 bit Windows 11 Operating System512 GB SSD35.56 cm (14 inch)",
+    "laptop_price": "32999.00",
+    "laptop_rating": "4.4",
+    "laptop_image": "laptops/41.jpg"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 42,
+  "fields": {
+    "laptop_name": "ASUS ExpertBook P1 Intel Core 3 100U -",
+    "laptop_description": "Intel Core 3 Processor8 GB DDR4 RAM64 bit Windows 11 Operating System512 GB SSD39.62 cm (15.6 inch) Display1 Year Onsite Service",
+    "laptop_price": "10999.00",
+    "laptop_rating": "4.4",
+    "laptop_image": "laptops/42.jpg"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 43,
+  "fields": {
+    "laptop_name": "Samsung Galaxy Book4 Metal Intel Core",
+    "laptop_description": "Intel Core i5 Processor (13th Gen)16 GB LPDDR4X RAM64 bit Windows 11 Operating System512 GB SSD39.62 cm",
+    "laptop_price": "86999.00",
+    "laptop_rating": "4.4",
+    "laptop_image": "laptops/43.jpg"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 44,
+  "fields": {
+    "laptop_name": "Acer Aspire 14 AMD Ryzen 3 3200U - (",
+    "laptop_description": "AMD Ryzen 3 Processor8 GB DDR4 RAM64 bit Windows 11 Home Operating System512 GB SSD35.56 cm (14 inch) Display",
+    "laptop_price": "86999.00",
+    "laptop_rating": "4.1",
+    "laptop_image": "laptops/44.jpg"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 45,
+  "fields": {
+    "laptop_name": "HP Victus Intel Core i5 13th Gen 13420 H - (",
+    "laptop_description": "Intel Core i5 Processor (13th Gen)16 GB DDR4 RAMWindows 11 Home Operating System512 GB SSD3",
+    "laptop_price": "13499.00",
+    "laptop_rating": "4.3",
+    "laptop_image": "laptops/45.jpg"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 46,
+  "fields": {
+    "laptop_name": "ASUS Vivobook 14 (2025) with Office 2024",
+    "laptop_description": "Intel Core Ultra 5 Processor16 GB DDR5 RAMWindows 11 Home Operating System512 GB SSD35.56 cm (14 Inch)",
+    "laptop_price": "65999.00",
+    "laptop_rating": "4.4",
+    "laptop_image": "laptops/46.jpg"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 47,
+  "fields": {
+    "laptop_name": "Lenovo 100e Chromebook Gen 4 MediaTek",
+    "laptop_description": "MediaTek Kompanio 520 Processor4 GB LPDDR4X RAMChrome Operating System29.46 cm (11.6 Inch)",
+    "laptop_price": "17999.00",
+    "laptop_rating": "4",
+    "laptop_image": "laptops/47.jpg"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 48,
+  "fields": {
+    "laptop_name": "Acer Chromebook MediaTek Kompanio",
+    "laptop_description": "MediaTek MediaTek Kompanio 540 Processor4 GB LPDDR5X RAM64 bit Chrome Operating System39.62 cm (15.6 inch) Display1 Year Onsite Service",
+    "laptop_price": "9999.00",
+    "laptop_rating": "4.4",
+    "laptop_image": "laptops/48.jpg"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 49,
+  "fields": {
+    "laptop_name": "ASUS ExpertBook P1 with 1 Yr ADP (i5 1",
+    "laptop_description": "Intel Core 5 Processor16 GB DDR4 RAM64 bit Windows 11 Home Operating System512 GB SSD35.56 cm",
+    "laptop_price": "86999.00",
+    "laptop_rating": "4.4",
+    "laptop_image": "laptops/49.jpg"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 50,
+  "fields": {
+    "laptop_name": "DELL Alienware 15 AMD Ryzen 7 260 -",
+    "laptop_description": "AMD Ryzen 7 Processor16 GB DDR5 RAMWindows 11 Home Operating System512 GB SSD38.1 cm (15 inch)",
+    "laptop_price": "40999.00",
+    "laptop_rating": "4.6",
+    "laptop_image": "laptops/50.jpg"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 51,
+  "fields": {
+    "laptop_name": "MICROSOFT Surface Pro 12\" Core 8",
+    "laptop_description": "Snapdragon X Plus Processor16 GB LPDDR5X RAM64 bit Windows 11 Home Operating System256 GB SSD30.48 cm (12 Inch)",
+    "laptop_price": "65999.00",
+    "laptop_rating": "4.3",
+    "laptop_image": "laptops/51.jpg"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 52,
+  "fields": {
+    "laptop_name": "MSI Modern 14 AMD Ryzen 5 Hexa Core",
+    "laptop_description": "AMD Ryzen 5 Hexa Core Processor8 GB DDR4 RAMWindows 11 Operating System512 GB SSD35.56 cm (14 Inch)",
+    "laptop_price": "65999.00",
+    "laptop_rating": "4.7",
+    "laptop_image": "laptops/52.jpg"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 53,
+  "fields": {
+    "laptop_name": "GIGABYTE A16 Intel Core i5 13th Gen 13420",
+    "laptop_description": "Intel Core i5 Processor (13th Gen)16 GB DDR5 RAM64 bit Windows 11 Operating System512 GB SSD40.64 cm (16 inch)",
+    "laptop_price": "31999.00",
+    "laptop_rating": "4.3",
+    "laptop_image": "laptops/53.jpg"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 54,
+  "fields": {
+    "laptop_name": "MSI Modern 14 AMD Ryzen 5 Hexa Core",
+    "laptop_description": "AMD Ryzen 5 Hexa Core Processor8 GB DDR4 RAMWindows 11 Operating System512 GB SSD35.56 cm (14 Inch)",
+    "laptop_price": "11999.00",
+    "laptop_rating": "4.4",
+    "laptop_image": "laptops/54.jpg"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 55,
+  "fields": {
+    "laptop_name": "MOTOROLA Motobook 60 Full Metal 2.8K",
+    "laptop_description": "Intel Core 5 Processor (Series 2)16 GB DDR5 RAM64 bit Windows 11 Operating System512 GB SSD35.56 cm (14 Inch)",
+    "laptop_price": "13999.00",
+    "laptop_rating": "4.2",
+    "laptop_image": "laptops/55.jpg"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 56,
+  "fields": {
+    "laptop_name": "HP 15 Intel Core 5 120U - (24 GB/512 GB",
+    "laptop_description": "Intel Core 5 Processor24 GB DDR5 RAMWindows 11 Home Operating System512 GB SSD39.62 cm (15.6 inch)",
+    "laptop_price": "20499.00",
+    "laptop_rating": "4.4",
+    "laptop_image": "laptops/56.jpg"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 57,
+  "fields": {
+    "laptop_name": "ASUS ExpertBook P1 Intel Core 3 100U -",
+    "laptop_description": "Intel Core 3 Processor8 GB DDR4 RAM64 bit Windows 11 Operating System512 GB SSD35.56 cm (14 inch)",
+    "laptop_price": "22999.00",
+    "laptop_rating": "4.4",
+    "laptop_image": "laptops/57.jpg"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 58,
+  "fields": {
+    "laptop_name": "MOTOROLA Motobook 60 Full Metal",
+    "laptop_description": "Intel Core 5 Processor (Series 2)16 GB DDR5 RAM64 bit Windows 11 Operating System512 GB SSD35.56 cm (14 Inch) DisplayOffice Home 20241 Year Onsite Warranty",
+    "laptop_price": "27999.00",
+    "laptop_rating": "4.2",
+    "laptop_image": "laptops/58.jpg"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 59,
+  "fields": {
+    "laptop_name": "HP 15 (i5 14th Gen) Intel Core 5 120U",
+    "laptop_description": "Intel Core 5 Processor16 GB DDR5 RAMWindows 11 Home Operating System512 GB SSD39.62 cm (15.6 Inch)",
+    "laptop_price": "9999.00",
+    "laptop_rating": "4.1",
+    "laptop_image": "laptops/59.jpg"
+  }
+},
+{
+  "model": "APP.laptops",
+  "pk": 60,
+  "fields": {
+    "laptop_name": "Acer Aspire14 AMD Ryzen 3 3200U",
+    "laptop_description": "AMD Ryzen 3 Processor8 GB DDR4 RAM64 bit Windows 11 Home Operating System256 GB SSD35.56 cm (14 inch) Display1 Year Onsite Service",
+    "laptop_price": "16999.00",
+    "laptop_rating": "4.5",
+    "laptop_image": "laptops/60.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 21,
+  "fields": {
+    "mobile_name": "OPPO K14 Plus 5G (Star White, 128 GB)",
+    "mobile_description": "6 GB RAM | 128 GB ROM17.22 cm (6.78 inch) Full HD+ AMOLED Display50MP + 2MP | 16MP Front Camera8000 mAh Batteryessor1 Year Manufacturer Warranty for Device",
+    "mobile_price": "32999.00",
+    "mobile_rating": "4.4",
+    "mobile_image": "mobiles/21.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 22,
+  "fields": {
+    "mobile_name": "BOLTT EVO (Sky Blue, 64 GB)",
+    "mobile_description": "4 GB RAM | 64 GB ROM | Expandable Upto 1 TB17.25 cm (6.79 inch) HD+ Display50MP + 2MP | 8MP Front Camera6000 mAh Lithium ion BatteryT7250 Processor6.79''",
+    "mobile_price": "10999.00",
+    "mobile_rating": "4.1",
+    "mobile_image": "mobiles/22.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 23,
+  "fields": {
+    "mobile_name": "Apple iPhone 17 (Lavender, 256 GB)",
+    "mobile_description": "256 GB ROM16.0 cm (6.3 inch) Super Retina XDR Display48MP + 48MP | 18MP Front CameraA19 Chip, 6 Core Processor ProcessorApple One (1) Year Limited Warranty",
+    "mobile_price": "86999.00",
+    "mobile_rating": "4.6",
+    "mobile_image": "mobiles/23.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 24,
+  "fields": {
+    "mobile_name": "Apple iPhone 17 (Black, 256 GB)",
+    "mobile_description": "256 GB ROM16.0 cm (6.3 inch) Super Retina XDR Display48MP + 48MP | 18MP Front CameraA19 Chip, 6 Core Processor ProcessorApple One (1) Year Limited Warranty",
+    "mobile_price": "86999.00",
+    "mobile_rating": "4.6",
+    "mobile_image": "mobiles/24.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 25,
+  "fields": {
+    "mobile_name": "Tecno Spark Go 3 (Ink Black, 64 GB)",
+    "mobile_description": "4 GB RAM | 64 GB ROM17.12 cm (6.74 inch) HD+ Display13MP Rear Camera | 8MP Front Camera5000 mAh Lithium Polymer BatteryT7250 Processor1 Year Manufacturer Warranty",
+    "mobile_price": "13499.00",
+    "mobile_rating": "4.1",
+    "mobile_image": "mobiles/25.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 26,
+  "fields": {
+    "mobile_name": "Samsung Galaxy S25 5G Snapdragon (Navy, 128 GB)",
+    "mobile_description": "12 GB RAM | 128 GB ROM15.75 cm (6.2 inch) Full HD+ Display50MP + 10MP + 12MP | 12MP Front Camera",
+    "mobile_price": "65999.00",
+    "mobile_rating": "4.6",
+    "mobile_image": "mobiles/26.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 27,
+  "fields": {
+    "mobile_name": "vivo T5 Lite 44W 5G (Twilight Shadow, 64 GB)",
+    "mobile_description": "4 GB RAM | 64 GB ROM17.12 cm (6.74 inch) HD+ Display50MP + 0.08MP | 5MP Front Camera6500 mAh L",
+    "mobile_price": "17999.00",
+    "mobile_rating": "4.3",
+    "mobile_image": "mobiles/27.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 28,
+  "fields": {
+    "mobile_name": "Apple iPhone 17 (White, 256 GB)",
+    "mobile_description": "256 GB ROM16.0 cm (6.3 inch) Super Retina XDR Display48MP + 48MP | 18MP Front CameraA19 Chip, 6 Core Processor ProcessorApple One (1) Year Limited Warranty",
+    "mobile_price": "86999.00",
+    "mobile_rating": "4.6",
+    "mobile_image": "mobiles/28.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 29,
+  "fields": {
+    "mobile_name": "Ai+ Pulse 2 FE (Blue, 64 GB)",
+    "mobile_description": "4 GB RAM | 64 GB ROM16.94 cm (6.67 inch) HD+ Display50MP Rear Camera | 8MP Front Camera5000 mAh Li-polymer BatteryG81 Processor1 Year Warranty on Handset",
+    "mobile_price": "9999.00",
+    "mobile_rating": "4.3",
+    "mobile_image": "mobiles/29.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 30,
+  "fields": {
+    "mobile_name": "Samsung Galaxy A36 5G (Dark Blue, 256 GB)",
+    "mobile_description": "8 GB RAM | 256 GB ROM17.02 cm (6.7 inch) Full HD+ Display50MP + 8MP | 12MP Front Camera5000 mAh BatteryQualcomm Snapdragon 6 Gen 3 Processor",
+    "mobile_price": "40999.00",
+    "mobile_rating": "4.4",
+    "mobile_image": "mobiles/30.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 31,
+  "fields": {
+    "mobile_name": "Samsung Galaxy S25 5G Snapdragon (Icyblue, 128 GB)",
+    "mobile_description": "12 GB RAM | 128 GB ROM15.75 cm (6.2 inch) Full HD+ Display50MP + 10MP + 12MP | 12MP Front Camera",
+    "mobile_price": "65999.00",
+    "mobile_rating": "4.6",
+    "mobile_image": "mobiles/31.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 32,
+  "fields": {
+    "mobile_name": "Samsung Galaxy S25 5G Snapdragon (Mint, 128 GB)",
+    "mobile_description": "12 GB RAM | 128 GB ROM15.75 cm (6.2 inch) Full HD+ Display50MP + 10MP + 12MP | 12MP Front Camera",
+    "mobile_price": "65999.00",
+    "mobile_rating": "4.6",
+    "mobile_image": "mobiles/32.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 33,
+  "fields": {
+    "mobile_name": "Nothing Phone (4b) (White, 128 GB)",
+    "mobile_description": "6 GB RAM | 128 GB ROM17.2 cm (6.77 inch) Full HD+ AMOLED Display50MP + 8MP | 16MP Front Camera6000 mAh Lithium ion Battery6 Gen 4 Processor1 Year Manufacturing Warranty",
+    "mobile_price": "31999.00",
+    "mobile_rating": "4.4",
+    "mobile_image": "mobiles/33.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 34,
+  "fields": {
+    "mobile_name": "LAVA Virat V1 5G (Sonar Gold, 64 GB)",
+    "mobile_description": "4 GB RAM | 64 GB ROM17.14 cm (6.75 inch) Display13MP Rear Camera6000 mAh Battery1 Year Manufacturer Warranty for Device and 6 Months for In-Box Accessories",
+    "mobile_price": "11999.00",
+    "mobile_rating": "4.1",
+    "mobile_image": "mobiles/34.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 35,
+  "fields": {
+    "mobile_name": "POCO C85x 5G (Elite Black, 64 GB)",
+    "mobile_description": "4 GB RAM | 64 GB ROM | Expandable Upto 2 TB17.53 cm (6.9 inch) HD+ Display32MP Rear Camera6300 mAh Lithium-Ion Polymer BatteryT8300 Processor1 Year Manufacturer Warranty",
+    "mobile_price": "14999.00",
+    "mobile_rating": "4",
+    "mobile_image": "mobiles/35.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 36,
+  "fields": {
+    "mobile_name": "HMD Vibe2 5G (Nordic Blue, 128 GB)",
+    "mobile_description": "4 GB RAM | 128 GB ROM17.02 cm (6.7 inch) HD+ Display50MP Rear Camera | 8MP Front Camera6000 mAh Li-Poly Battery1-year manufacturer warranty",
+    "mobile_price": "13999.00",
+    "mobile_rating": "4.4",
+    "mobile_image": "mobiles/36.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 37,
+  "fields": {
+    "mobile_name": "Vivo T4 Lite 5G (Prism Blue 2026) ( 4GB 64GB)",
+    "mobile_description": "4 GB RAM | 64 GB ROM | Expandable Upto 2 TB17.12 cm (6.74 inch) HD+ Display50MP + 2MP | 5MP Front Camera6000 mAh BatteryDimensity 6300 5G Processor",
+    "mobile_price": "16999.00",
+    "mobile_rating": "4.3",
+    "mobile_image": "mobiles/37.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 38,
+  "fields": {
+    "mobile_name": "vivo T5 Lite 44W 5G (Wave Blue, 128 GB)",
+    "mobile_description": "4 GB RAM | 128 GB ROM17.12 cm (6.74 inch) HD+ Display50MP + 0.08MP | 5MP Front Camera6500 mAh Li-ion BatteryDimensity 6300",
+    "mobile_price": "20499.00",
+    "mobile_rating": "4.3",
+    "mobile_image": "mobiles/38.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 39,
+  "fields": {
+    "mobile_name": "vivo T5 Lite 44W 5G (Wave Blue, 128 GB)",
+    "mobile_description": "6 GB RAM | 128 GB ROM17.12 cm (6.74 inch) HD+ Display50MP + 0.08MP | 5MP Front Camera6500 mAh",
+    "mobile_price": "22999.00",
+    "mobile_rating": "4.3",
+    "mobile_image": "mobiles/39.jpg"
+  }
+},
+{
+  "model": "APP.mobiles",
+  "pk": 40,
+  "fields": {
+    "mobile_name": "Samsung Galaxy F07 (Green, 64 GB)",
+    "mobile_description": "4 GB RAM | 64 GB ROM | Expandable Upto 2 TB17.02 cm (6.7 inch) Full HD+ Super AMOLED Display50MP + 2MP | 8MP Front Camera5000 mAh BatteryHelio G99 Processor",
+    "mobile_price": "11999.00",
+    "mobile_rating": "4.2",
+    "mobile_image": "mobiles/40.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 21,
+  "fields": {
+    "shoe_name": "RED TAPE",
+    "shoe_description": "Sports Shoes for Men Walking Shoes For Men",
+    "shoe_price": "1034.00",
+    "shoe_rating": "3.3",
+    "shoe_image": "shoes/21.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 22,
+  "fields": {
+    "shoe_name": "RED TAPE",
+    "shoe_description": "Walking Shoes For Men",
+    "shoe_price": "925.00",
+    "shoe_rating": "3.9",
+    "shoe_image": "shoes/22.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 23,
+  "fields": {
+    "shoe_name": "PUMA",
+    "shoe_description": "Zod Runner V3 IDP Sneakers For Men",
+    "shoe_price": "995.00",
+    "shoe_rating": "4.1",
+    "shoe_image": "shoes/23.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 24,
+  "fields": {
+    "shoe_name": "PUMA",
+    "shoe_description": "Zod Runner V3 IDP Sneakers For Men",
+    "shoe_price": "995.00",
+    "shoe_rating": "4.1",
+    "shoe_image": "shoes/24.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 25,
+  "fields": {
+    "shoe_name": "RED TAPE",
+    "shoe_description": "Athleisure Low Cut Sports Shoes for Men Walking Shoes F...",
+    "shoe_price": "1049.00",
+    "shoe_rating": "4.4",
+    "shoe_image": "shoes/25.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 26,
+  "fields": {
+    "shoe_name": "RED TAPE",
+    "shoe_description": "ETPU Athleisure Shoes for Men | Cultured Round-Toe Shap...",
+    "shoe_price": "987.00",
+    "shoe_rating": "4.1",
+    "shoe_image": "shoes/26.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 27,
+  "fields": {
+    "shoe_name": "RED TAPE",
+    "shoe_description": "Low Cut Sports Shoes for Men in Blue | Sports Shoes Wal...",
+    "shoe_price": "1143.00",
+    "shoe_rating": "4.4",
+    "shoe_image": "shoes/27.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 28,
+  "fields": {
+    "shoe_name": "CAMPUS",
+    "shoe_description": "MIKE (N) Running Shoes For Men",
+    "shoe_price": "925.00",
+    "shoe_rating": "4.4",
+    "shoe_image": "shoes/28.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 29,
+  "fields": {
+    "shoe_name": "RED TAPE",
+    "shoe_description": "Walking Shoes For Men",
+    "shoe_price": "927.00",
+    "shoe_rating": "4.8",
+    "shoe_image": "shoes/29.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 30,
+  "fields": {
+    "shoe_name": "RED TAPE",
+    "shoe_description": "Low Cut Sports Shoes for Men in Black | Sports Shoes Wa...",
+    "shoe_price": "1206.00",
+    "shoe_rating": "4.2",
+    "shoe_image": "shoes/30.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 31,
+  "fields": {
+    "shoe_name": "RED TAPE",
+    "shoe_description": "Athleisure Drift+ Sports Shoes for Men Walking Shoes Fo...",
+    "shoe_price": "1270.00",
+    "shoe_rating": "4.4",
+    "shoe_image": "shoes/31.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 32,
+  "fields": {
+    "shoe_name": "RED TAPE",
+    "shoe_description": "Athleisure Walking Shoes For Men",
+    "shoe_price": "1246.00",
+    "shoe_rating": "4.1",
+    "shoe_image": "shoes/32.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 33,
+  "fields": {
+    "shoe_name": "CAMPUS",
+    "shoe_description": "HURRICANE Running Shoes For Men",
+    "shoe_price": "821.00",
+    "shoe_rating": "4.6",
+    "shoe_image": "shoes/33.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 34,
+  "fields": {
+    "shoe_name": "RED TAPE",
+    "shoe_description": "Walking Shoes For Men",
+    "shoe_price": "1081.00",
+    "shoe_rating": "4.1",
+    "shoe_image": "shoes/34.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 35,
+  "fields": {
+    "shoe_name": "RED TAPE",
+    "shoe_description": "Sports Shoes for Men Walking Shoes For Men",
+    "shoe_price": "1034.00",
+    "shoe_rating": "4",
+    "shoe_image": "shoes/35.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 36,
+  "fields": {
+    "shoe_name": "RED TAPE",
+    "shoe_description": "Sports Shoes for Men Walking Shoes For Men",
+    "shoe_price": "1034.00",
+    "shoe_rating": "4.1",
+    "shoe_image": "shoes/36.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 37,
+  "fields": {
+    "shoe_name": "RED TAPE",
+    "shoe_description": "Athleisure Sports Shoes for Men Walking Shoes For Men",
+    "shoe_price": "1069.00",
+    "shoe_rating": "4",
+    "shoe_image": "shoes/37.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 38,
+  "fields": {
+    "shoe_name": "RED TAPE",
+    "shoe_description": "Low-Cut Comfort Shoes | Athleisure Sports Shoes Walking...",
+    "shoe_price": "956.00",
+    "shoe_rating": "4.3",
+    "shoe_image": "shoes/38.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 39,
+  "fields": {
+    "shoe_name": "CAMPUS",
+    "shoe_description": "OXYFIT (N) Men's Casual Shoes | Memory Foam & PilloFoam...",
+    "shoe_price": "839.00",
+    "shoe_rating": "4.4",
+    "shoe_image": "shoes/39.jpg"
+  }
+},
+{
+  "model": "APP.shoes",
+  "pk": 40,
+  "fields": {
+    "shoe_name": "CAMPUS",
+    "shoe_description": "HURRICANE Running Shoes For Men",
+    "shoe_price": "829.00",
+    "shoe_rating": "4.3",
+    "shoe_image": "shoes/40.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 1,
+  "fields": {
+    "shoe_name": "LIBERTY",
+    "shoe_description": "Fortune BENSTOCK1E Formal Shoes With TPR Sole | Durable...",
+    "shoe_price": "719.00",
+    "shoe_rating": "4.4",
+    "shoe_image": "formal_shoes/1.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 2,
+  "fields": {
+    "shoe_name": "LIBERTY",
+    "shoe_description": "LUCIO-201 Formal Shoes With PU Upper | Comfortable Offi...",
+    "shoe_price": "801.00",
+    "shoe_rating": "3.2",
+    "shoe_image": "formal_shoes/2.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 3,
+  "fields": {
+    "shoe_name": "flostar",
+    "shoe_description": "Men's High Quality Trendy Chelsea Boot Shoes Outdoors F...",
+    "shoe_price": "324.00",
+    "shoe_rating": "4.1",
+    "shoe_image": "formal_shoes/3.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 4,
+  "fields": {
+    "shoe_name": "Bata",
+    "shoe_description": "formal derby Derby For Men",
+    "shoe_price": "500.00",
+    "shoe_rating": "4.4",
+    "shoe_image": "formal_shoes/4.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 5,
+  "fields": {
+    "shoe_name": "Bruklinn",
+    "shoe_description": "Chelsea Boots For Men Boots For Men",
+    "shoe_price": "774.00",
+    "shoe_rating": "4.1",
+    "shoe_image": "formal_shoes/5.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 6,
+  "fields": {
+    "shoe_name": "LOUIS PHILIPPE",
+    "shoe_description": "Premium Leather Breathable Anti-Slip Flat Heel Semi F L...",
+    "shoe_price": "1887.00",
+    "shoe_rating": "4.1",
+    "shoe_image": "formal_shoes/6.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 7,
+  "fields": {
+    "shoe_name": "action",
+    "shoe_description": "DOTCOM OFFICE-84 Trendy Comfortable Durable comfortable...",
+    "shoe_price": "449.00",
+    "shoe_rating": "3.7",
+    "shoe_image": "formal_shoes/7.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 8,
+  "fields": {
+    "shoe_name": "kickonus",
+    "shoe_description": "Stylish Men's Formal Slip-On Shoes - Premium Polished S...",
+    "shoe_price": "361.00",
+    "shoe_rating": "4.4",
+    "shoe_image": "formal_shoes/8.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 9,
+  "fields": {
+    "shoe_name": "Farrier",
+    "shoe_description": "KCD 502 BROWN Mocassin For Men",
+    "shoe_price": "459.00",
+    "shoe_rating": "3.9",
+    "shoe_image": "formal_shoes/9.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 10,
+  "fields": {
+    "shoe_name": "Azzaro Black",
+    "shoe_description": "Jumbo Lace Up Shoes For Men",
+    "shoe_price": "572.00",
+    "shoe_rating": "4.4",
+    "shoe_image": "formal_shoes/10.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 11,
+  "fields": {
+    "shoe_name": "LIBERTY",
+    "shoe_description": "Fortune HML-11E Formal Lacing Shoes With PU Sole | Ligh...",
+    "shoe_price": "749.00",
+    "shoe_rating": "4.8",
+    "shoe_image": "formal_shoes/11.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 12,
+  "fields": {
+    "shoe_name": "Bata",
+    "shoe_description": "Men's Derby formal shoes Derby For Men",
+    "shoe_price": "551.00",
+    "shoe_rating": "4.1",
+    "shoe_image": "formal_shoes/12.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 13,
+  "fields": {
+    "shoe_name": "VibeStep",
+    "shoe_description": "Men Black Formal Loafer & Party Wear Comfortable Office...",
+    "shoe_price": "530.00",
+    "shoe_rating": "2.8",
+    "shoe_image": "formal_shoes/13.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 14,
+  "fields": {
+    "shoe_name": "Allen Cooper",
+    "shoe_description": "Genuine Premium Leather Luxury Business Formals Lace Up...",
+    "shoe_price": "1310.00",
+    "shoe_rating": "4.3",
+    "shoe_image": "formal_shoes/14.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 15,
+  "fields": {
+    "shoe_name": "Foxkard",
+    "shoe_description": "Men's Formal Shoes | Stylish Comfortable Office & Busin...",
+    "shoe_price": "488.00",
+    "shoe_rating": "4.3",
+    "shoe_image": "formal_shoes/15.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 16,
+  "fields": {
+    "shoe_name": "mercy",
+    "shoe_description": "Men Black Leather Formal Shoes | Office, Party & Weddin...",
+    "shoe_price": "382.00",
+    "shoe_rating": "4.6",
+    "shoe_image": "formal_shoes/16.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 17,
+  "fields": {
+    "shoe_name": "LIBERTY",
+    "shoe_description": "Fortune HOL-132E Formal Slip-on Shoes With PU Upper | P...",
+    "shoe_price": "651.00",
+    "shoe_rating": "4",
+    "shoe_image": "formal_shoes/17.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 18,
+  "fields": {
+    "shoe_name": "Aaeshu",
+    "shoe_description": "Men and stylish comfortable black color formal shoe Sli...",
+    "shoe_price": "522.00",
+    "shoe_rating": "4",
+    "shoe_image": "formal_shoes/18.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 19,
+  "fields": {
+    "shoe_name": "LIBERTY",
+    "shoe_description": "Fortune BENSTOCK1E Formal Shoes With TPR Sole | Durable...",
+    "shoe_price": "719.00",
+    "shoe_rating": "4.4",
+    "shoe_image": "formal_shoes/19.jpg"
+  }
+},
+{
+  "model": "APP.formal_shoes",
+  "pk": 20,
+  "fields": {
+    "shoe_name": "VibeStep",
+    "shoe_description": "Men Black Formal Synthetic Leather Office Wear Shoes Sl...",
+    "shoe_price": "526.00",
+    "shoe_rating": "4.2",
+    "shoe_image": "formal_shoes/20.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 1,
+  "fields": {
+    "shirt_name": "WROGN",
+    "shirt_description": "Men Slim Fit Solid Casual Shirt",
+    "shirt_price": "699.00",
+    "shirt_image": "shirt/1.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 2,
+  "fields": {
+    "shirt_name": "WROGN",
+    "shirt_description": "Men Regular Fit Solid Casual Shirt",
+    "shirt_price": "734.00",
+    "shirt_image": "shirt/2.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 3,
+  "fields": {
+    "shirt_name": "Surhi",
+    "shirt_description": "Men Regular Fit Checkered Spread Collar Casual Shirt",
+    "shirt_price": "237.00",
+    "shirt_image": "shirt/3.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 4,
+  "fields": {
+    "shirt_name": "METRONAUT",
+    "shirt_description": "Men Regular Fit Solid Spread Collar Casual Shirt",
+    "shirt_price": "244.00",
+    "shirt_image": "shirt/4.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 5,
+  "fields": {
+    "shirt_name": "COMBRAIDED",
+    "shirt_description": "Men Regular Fit Solid Spread Collar Casual Shirt",
+    "shirt_price": "288.00",
+    "shirt_image": "shirt/5.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 6,
+  "fields": {
+    "shirt_name": "WROGN",
+    "shirt_description": "Men Slim Fit Solid Spread Collar Casual Shirt",
+    "shirt_price": "804.00",
+    "shirt_image": "shirt/6.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 7,
+  "fields": {
+    "shirt_name": "tallwalker",
+    "shirt_description": "Men Slim Fit Checkered Button Down Collar Casual Shirt",
+    "shirt_price": "408.00",
+    "shirt_image": "shirt/7.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 8,
+  "fields": {
+    "shirt_name": "METRONAUT",
+    "shirt_description": "Men Regular Fit Solid Spread Collar Casual Shirt",
+    "shirt_price": "265.00",
+    "shirt_image": "shirt/8.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 9,
+  "fields": {
+    "shirt_name": "PURE MAN",
+    "shirt_description": "Men Slim Fit Checkered Spread Collar Casual Shirt",
+    "shirt_price": "276.00",
+    "shirt_image": "shirt/9.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 10,
+  "fields": {
+    "shirt_name": "METRONAUT",
+    "shirt_description": "Men Regular Fit Solid Spread Collar Casual Shirt",
+    "shirt_price": "321.00",
+    "shirt_image": "shirt/10.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 11,
+  "fields": {
+    "shirt_name": "COMBRAIDED",
+    "shirt_description": "Men Regular Fit Self Design Spread Collar Casual Shirt",
+    "shirt_price": "450.00",
+    "shirt_image": "shirt/11.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 12,
+  "fields": {
+    "shirt_name": "WROGN",
+    "shirt_description": "Men Regular Fit Solid Casual Shirt",
+    "shirt_price": "629.00",
+    "shirt_image": "shirt/12.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 13,
+  "fields": {
+    "shirt_name": "METRONAUT",
+    "shirt_description": "Men Regular Fit Solid Spread Collar Casual Shirt",
+    "shirt_price": "414.00",
+    "shirt_image": "shirt/13.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 14,
+  "fields": {
+    "shirt_name": "VeBNoR",
+    "shirt_description": "Men Regular Fit Solid Spread Collar Casual Shirt",
+    "shirt_price": "308.00",
+    "shirt_image": "shirt/14.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 15,
+  "fields": {
+    "shirt_name": "METRONAUT",
+    "shirt_description": "Men Regular Fit Checkered Spread Collar Casual Shirt",
+    "shirt_price": "620.00",
+    "shirt_image": "shirt/15.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 16,
+  "fields": {
+    "shirt_name": "Surhi",
+    "shirt_description": "Men Regular Fit Checkered Spread Collar Casual Shirt",
+    "shirt_price": "235.00",
+    "shirt_image": "shirt/16.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 17,
+  "fields": {
+    "shirt_name": "WROGN",
+    "shirt_description": "Men Regular Fit Solid Casual Shirt",
+    "shirt_price": "699.00",
+    "shirt_image": "shirt/17.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 18,
+  "fields": {
+    "shirt_name": "COMBRAIDED",
+    "shirt_description": "Men Regular Fit Self Design Spread Collar Casual Shirt",
+    "shirt_price": "257.00",
+    "shirt_image": "shirt/18.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 19,
+  "fields": {
+    "shirt_name": "VeBNoR",
+    "shirt_description": "Men Regular Fit Solid Mandarin Collar Casual Shirt",
+    "shirt_price": "316.00",
+    "shirt_image": "shirt/19.jpg"
+  }
+},
+{
+  "model": "APP.shirt",
+  "pk": 20,
+  "fields": {
+    "shirt_name": "VeBNoR",
+    "shirt_description": "Men Regular Fit Solid Mandarin Collar Casual Shirt",
+    "shirt_price": "302.00",
+    "shirt_image": "shirt/20.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 1,
+  "fields": {
+    "television_name": "Samsung Crystal 4K Vision AI 108 cm",
+    "television_description": "Ultra HD (4K) | LEDModel ID: UA43UE84AHULXLLaunch Year: 2026Total Sound Output: 30 W2 Year Warranty (1 Year Standard Warranty + 1 Year additional warranty on Panel)",
+    "television_price": "29750.00",
+    "television_rating": "4.3",
+    "television_image": "television/1.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 2,
+  "fields": {
+    "television_name": "Samsung Crystal 4K Vision AI 138 cm",
+    "television_description": "Ultra HD (4K) | LEDModel ID: UA55UE83AHULXLLaunch Year: 2026Total Sound Output: 30 W2 Year Warranty (1 Year Standard Warranty + 1 Year Additional Warranty On Panel)",
+    "television_price": "42990.00",
+    "television_rating": "4.3",
+    "television_image": "television/2.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 3,
+  "fields": {
+    "television_name": "XIAOMI A 80 cm (32 inch) HD Ready LED",
+    "television_description": "HD Ready | LEDModel ID: L32MB-AINLaunch Year: 2025Total Sound Output: 20 W1 year comprehensive warranty on product and 1 year additional on Panel provided",
+    "television_price": "11999.00",
+    "television_rating": "4.3",
+    "television_image": "television/3.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 4,
+  "fields": {
+    "television_name": "Samsung 108 cm (43 inch) Full HD LED",
+    "television_description": "Full HD | LEDModel ID: UA43F5550FUXXLLaunch Year: 2025Total Sound Output: 20 W2 Year Warranty (1 Year Standard Warranty + 1 Year additional warranty on Panel)",
+    "television_price": "23490.00",
+    "television_rating": "4.3",
+    "television_image": "television/4.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 5,
+  "fields": {
+    "television_name": "Samsung Vision AI 138 cm (55 inch) Ultra",
+    "television_description": "Ultra HD (4K) | Mini LEDModel ID: UA55M2EHAULXLLaunch Year: 2026Total Sound Output: 30 W2 Year Warranty (1 Year Standard Warranty + 1 Year Additional Warranty On Panel)",
+    "television_price": "46990.00",
+    "television_rating": "4.2",
+    "television_image": "television/5.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 6,
+  "fields": {
+    "television_name": "MOTOROLA 108 cm (43 inch) QLED Ultra HD (4K) Smart Google TV 2026 Edition",
+    "television_description": "Ultra HD (4K) | QLEDModel ID: 43UHDIQMWSDQLaunch Year: 2026Total Sound Output: 30 W1 Year Warranty on Product for Manufacturing Defects (Applicable only in INDIA)",
+    "television_price": "24249.00",
+    "television_rating": "4.3",
+    "television_image": "television/6.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 7,
+  "fields": {
+    "television_name": "MOTOROLA 80 cm (32 inch) QLED HD Ready Smart Google TV",
+    "television_description": "HD Ready | QLEDModel ID: 32HDGQMDDAQLaunch Year: 2025Total Sound Output: 40 W1 year Warranty for Manufacturing Defects",
+    "television_price": "12249.00",
+    "television_rating": "4.3",
+    "television_image": "television/7.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 8,
+  "fields": {
+    "television_name": "LG 139 cm (55 inch) Ultra HD (4K) LED Smart",
+    "television_description": "Ultra HD (4K) | LEDModel ID: 55NU870BPLALaunch Year: 2026Total Sound Output: 20 W1 year warranty on product provided by the manufacturer from date of purchase",
+    "television_price": "42999.00",
+    "television_rating": "4.2",
+    "television_image": "television/8.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 9,
+  "fields": {
+    "television_name": "TCL P6L 138 cm (55 inch) Ultra HD (4K) LED",
+    "television_description": "Ultra HD (4K) | LEDModel ID: 55P6LLaunch Year: 2026Total Sound Output: 28 W2 Years Product Warranty",
+    "television_price": "34500.00",
+    "television_rating": "4.4",
+    "television_image": "television/9.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 10,
+  "fields": {
+    "television_name": "PHILIPS Frameless 108 cm (43 inch) Full HD",
+    "television_description": "Full HD | LEDModel ID: 43PFT6130/94Launch Year: 2025Total Sound Output: 24 W1 Year Warranty on Product",
+    "television_price": "21999.00",
+    "television_rating": "4.2",
+    "television_image": "television/10.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 11,
+  "fields": {
+    "television_name": "Samsung Vision AI 108 cm (43 inch) Ultra",
+    "television_description": "Ultra HD (4K) | Mini LEDModel ID: UA43M2EHAULXLLaunch Year: 2026Total Sound Output: 30 W2 Year Warranty (1 Year Standard Warranty + 1 Year Additional Warranty On Panel)",
+    "television_price": "34990.00",
+    "television_rating": "4.2",
+    "television_image": "television/11.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 12,
+  "fields": {
+    "television_name": "realme TechLife 109 cm (43 inch) QLED Full HD Smart Google TV 2026 Edition",
+    "television_description": "Full HD | QLEDModel ID: 43FHDGQRGHMQLaunch Year: 2026Total Sound Output: 50 W1 Year Warranty for Manufacturing Defects On Product (Applicable only in INDIA)",
+    "television_price": "20399.00",
+    "television_rating": "4.3",
+    "television_image": "television/12.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 13,
+  "fields": {
+    "television_name": "Foxsky 109 cm (43 inch) Full HD LED Smart Android TV",
+    "television_description": "Full HD | LEDModel ID: 43FS-VS//43FSFHSLaunch Year: 2023Total Sound Output: 30 W1-Year Foxsky India Standard Warranty on Product from the date of purchase",
+    "television_price": "13699.00",
+    "television_rating": "4.1",
+    "television_image": "television/13.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 14,
+  "fields": {
+    "television_name": "VW Spectra Series 109 cm (43 inch) QLED",
+    "television_description": "Full HD | QLEDModel ID: VW43AQ1.Launch Year: 2025Total Sound Output: 24 W18 Months Onsite Warranty On Product Provided By The Manufacturer From Date Of Purchase",
+    "television_price": "14999.00",
+    "television_rating": "4.2",
+    "television_image": "television/14.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 15,
+  "fields": {
+    "television_name": "Samsung Crystal 4K Vision AI 138 cm",
+    "television_description": "Ultra HD (4K) | LEDModel ID: UA55UE83AHULXLLaunch Year: 2026Total Sound Output: 30 W2 Year Warranty (1 Year Standard Warranty + 1 Year Additional Warranty On Panel)",
+    "television_price": "42990.00",
+    "television_rating": "4.3",
+    "television_image": "television/15.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 16,
+  "fields": {
+    "television_name": "Samsung Crystal 4K Vision AI 108 cm",
+    "television_description": "Ultra HD (4K) | LEDModel ID: UA43UE84AHULXLLaunch Year: 2026Total Sound Output: 30 W2 Year Warranty (1 Year Standard Warranty + 1 Year additional warranty on Panel)",
+    "television_price": "29750.00",
+    "television_rating": "4.3",
+    "television_image": "television/16.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 17,
+  "fields": {
+    "television_name": "LG 108 cm (43 inch) Ultra HD (4K) LED",
+    "television_description": "Ultra HD (4K) | LEDModel ID: 43NU870BPLALaunch Year: 2026Total Sound Output: 20 W1 year warranty on product provided by the manufacturer from date of purchase",
+    "television_price": "31999.00",
+    "television_rating": "4.2",
+    "television_image": "television/17.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 18,
+  "fields": {
+    "television_name": "LG 139 cm (55 inch) Ultra HD (4K) LED",
+    "television_description": "Ultra HD (4K) | LEDModel ID: 55NU870BPLALaunch Year: 2026Total Sound Output: 20 W1 year warranty on product provided by the manufacturer from date ofice)",
+    "television_price": "42999.00",
+    "television_rating": "4.2",
+    "television_image": "television/18.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 19,
+  "fields": {
+    "television_name": "LG AI LB65 80 cm (32 inch) Full HD LED",
+    "television_description": "Full HD | LEDModel ID: 32LB650BPLALaunch Year: 2026Total Sound Output: 10 W1 year warranty on product provided by : 9711709999",
+    "television_price": "15999.00",
+    "television_rating": "4.3",
+    "television_image": "television/19.jpg"
+  }
+},
+{
+  "model": "APP.television",
+  "pk": 20,
+  "fields": {
+    "television_name": "Samsung 108 cm (43 inch) Full HD LED",
+    "television_description": "Full HD | LEDModel ID: UA43F5650FUXXLLaunch Year: 2026Total Sound Output: 20 W2 Year Warranty (1 Y",
+    "television_price": "23490.00",
+    "television_rating": "4.3",
+    "television_image": "television/20.jpg"
+  }
+},
+{
+  "model": "APP.jeans",
+  "pk": 1,
+  "fields": {
+    "jeans_name": "mevan",
+    "jeans_description": "Men Loose Fit Mid Rise White Jeans",
+    "jeans_price": "448.00",
+    "jeans_image": ""
+  }
+},
+{
+  "model": "APP.jeans",
+  "pk": 2,
+  "fields": {
+    "jeans_name": "mevan",
+    "jeans_description": "Men Regular Mid Rise Grey Jeans",
+    "jeans_price": "448.00",
+    "jeans_image": "jeans/2.jpg"
+  }
+},
+{
+  "model": "APP.jeans",
+  "pk": 3,
+  "fields": {
+    "jeans_name": "moda star",
+    "jeans_description": "Men Loose Fit Mid Rise Grey Jeans",
+    "jeans_price": "442.00",
+    "jeans_image": "jeans/3.jpg"
+  }
+},
+{
+  "model": "APP.jeans",
+  "pk": 4,
+  "fields": {
+    "jeans_name": "Allen Solly",
+    "jeans_description": "Men Loose Fit Mid Rise White Jeans",
+    "jeans_price": "924.00",
+    "jeans_image": "jeans/4.jpg"
+  }
+},
+{
+  "model": "APP.jeans",
+  "pk": 5,
+  "fields": {
+    "jeans_name": "Allen Solly",
+    "jeans_description": "Men Loose Fit Mid Rise Grey Jeans",
+    "jeans_price": "924.00",
+    "jeans_image": "jeans/5.jpg"
+  }
+},
+{
+  "model": "APP.jeans",
+  "pk": 6,
+  "fields": {
+    "jeans_name": "mevan",
+    "jeans_description": "Men Baggy Fit Mid Rise White Jeans",
+    "jeans_price": "448.00",
+    "jeans_image": "jeans/6.jpg"
+  }
+},
+{
+  "model": "APP.jeans",
+  "pk": 7,
+  "fields": {
+    "jeans_name": "linaria",
+    "jeans_description": "Men Regular Mid Rise Grey Jeans",
+    "jeans_price": "433.00",
+    "jeans_image": "jeans/7.jpg"
+  }
+},
+{
+  "model": "APP.jeans",
+  "pk": 8,
+  "fields": {
+    "jeans_name": "Pepe Jeans",
+    "jeans_description": "Men Regular Mid Rise Black Jeans",
+    "jeans_price": "863.00",
+    "jeans_image": "jeans/8.jpg"
+  }
+},
+{
+  "model": "APP.jeans",
+  "pk": 9,
+  "fields": {
+    "jeans_name": "LEVI'S",
+    "jeans_description": "Men Regular Mid Rise Grey Jeans",
+    "jeans_price": "1084.00",
+    "jeans_image": "jeans/9.jpg"
+  }
+},
+{
+  "model": "APP.jeans",
+  "pk": 10,
+  "fields": {
+    "jeans_name": "Snitch",
+    "jeans_description": "Boys Relaxed Fit Mid Rise Blue Jeans",
+    "jeans_price": "807.00",
+    "jeans_image": "jeans/10.jpg"
+  }
+},
+{
+  "model": "APP.jeans",
+  "pk": 11,
+  "fields": {
+    "jeans_name": "PETER ENGLAND",
+    "jeans_description": "Boys & Girls Loose Fit Low Rise Blue Jeans",
+    "jeans_price": "804.00",
+    "jeans_image": "jeans/11.jpg"
+  }
+},
+{
+  "model": "APP.jeans",
+  "pk": 12,
+  "fields": {
+    "jeans_name": "moda star",
+    "jeans_description": "Men Regular Mid Rise Grey Jeans",
+    "jeans_price": "457.00",
+    "jeans_image": "jeans/12.jpg"
+  }
+},
+{
+  "model": "APP.jeans",
+  "pk": 13,
+  "fields": {
+    "jeans_name": "mevan",
+    "jeans_description": "Women Flared High Rise Light Blue Jeans",
+    "jeans_price": "550.00",
+    "jeans_image": "jeans/13.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 1,
+  "fields": {
+    "kitchen_name": "USHA Spin Pro Cooper Motor 500 W Mixer Grinder",
+    "kitchen_description": "Power Consumption: 500 W3 Jars2 years on product and 5 years on motor.",
+    "kitchen_price": "2299.00",
+    "kitchen_rating": "4.3",
+    "kitchen_image": "kitchen/1.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 2,
+  "fields": {
+    "kitchen_name": "Skystar Supreme Elegant Mixer Grinder & S",
+    "kitchen_description": "Power Consumption: 750 W3 JarsJuicing2 Years Motor Warranty From The Date Of Purchase. To Extend The Warranty By An Additional",
+    "kitchen_price": "1419.00",
+    "kitchen_rating": "4",
+    "kitchen_image": "kitchen/2.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 3,
+  "fields": {
+    "kitchen_name": "Solara Cold Press Juicer Machine for Home,",
+    "kitchen_description": "Power Consumption: 200 W2 JarsJuicing1 Year Warranty Only on Registration at www.solara.in/pages/product-registration within 7 days of delivery",
+    "kitchen_price": "7999.00",
+    "kitchen_rating": "4.4",
+    "kitchen_image": "kitchen/3.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 4,
+  "fields": {
+    "kitchen_name": "HOME SAVER PurpleStorm 750 W Mixer Grinder",
+    "kitchen_description": "Power Consumption: 750 W4 JarsChutney JarJuicing1 year domestic warranty for motor or manufacturing defects",
+    "kitchen_price": "1498.00",
+    "kitchen_rating": "3.9",
+    "kitchen_image": "kitchen/4.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 5,
+  "fields": {
+    "kitchen_name": "DIGISMART 4 JARS 750 W Mixer Grinder",
+    "kitchen_description": "Power Consumption: 750 W4 JarsChutney JarJuicing2 Year Assured Replacement Warranty Of Motor From Our Authorized Service Center Only",
+    "kitchen_price": "1379.00",
+    "kitchen_rating": "4.1",
+    "kitchen_image": "kitchen/5.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 6,
+  "fields": {
+    "kitchen_name": "Prestige Plus 750 W Juicer Mixer Grinder",
+    "kitchen_description": "Power Consumption: 750 W4 JarsChutney JarJuicing2 Years Manufacturer Warranty",
+    "kitchen_price": "2699.00",
+    "kitchen_rating": "4.2",
+    "kitchen_image": "kitchen/6.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 7,
+  "fields": {
+    "kitchen_name": "Crompton Ameo 750 W Mixer Grinder",
+    "kitchen_description": "Power Consumption: 750 W4 JarsChutney JarJuicing2 Years Warranty on Product and 2 Years on Motor",
+    "kitchen_price": "2999.00",
+    "kitchen_rating": "4.2",
+    "kitchen_image": "kitchen/7.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 8,
+  "fields": {
+    "kitchen_name": "Havok Black_Mixer_4Jar 750 W Juicer Mixer Grinder",
+    "kitchen_description": "Power Consumption: 750 W4 JarsChutney JarJuicing18 Month Warranty on Motor and 6 months Warranty on Jars, One side shipping has to be paid",
+    "kitchen_price": "1410.00",
+    "kitchen_rating": "3.9",
+    "kitchen_image": "kitchen/8.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 9,
+  "fields": {
+    "kitchen_name": "MAHARAJA WHITELINE MX-261 500 W Mixer Grinder",
+    "kitchen_description": "Power Consumption: 500 W3 JarsChutney JarJuicing2 Year Manufacturing Warranty",
+    "kitchen_price": "1439.00",
+    "kitchen_rating": "4.2",
+    "kitchen_image": "kitchen/9.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 10,
+  "fields": {
+    "kitchen_name": "AGPglobal 400ml-Por-table USB Rechargeable Juicer Mini – Random Color 40 W Juicer",
+    "kitchen_description": "Power Consumption: 40 W2 JarsChutney JarJuicingNA",
+    "kitchen_price": "546.00",
+    "kitchen_rating": "2.8",
+    "kitchen_image": "kitchen/10.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 11,
+  "fields": {
+    "kitchen_name": "Kenstar AUREX 3J MG with Overload",
+    "kitchen_description": "Power Consumption: 500 W3 JarsChutney JarBacked by 1 Year Warranty",
+    "kitchen_price": "1299.00",
+    "kitchen_rating": "4",
+    "kitchen_image": "kitchen/11.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 12,
+  "fields": {
+    "kitchen_name": "NESTER Everyday Cold Press Juicer 300 W Juicer",
+    "kitchen_description": "Power Consumption: 300 W2 JarsChutney JarJuicing5 Year VIP warranty",
+    "kitchen_price": "13000.00",
+    "kitchen_rating": "4.2",
+    "kitchen_image": "kitchen/12.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 13,
+  "fields": {
+    "kitchen_name": "Crompton DS 500 W Mixer Grinder",
+    "kitchen_description": "Power Consumption: 500 W3 JarsChutney JarJuicing2 Years Domestic Warranty",
+    "kitchen_price": "1699.00",
+    "kitchen_rating": "4.1",
+    "kitchen_image": "kitchen/13.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 14,
+  "fields": {
+    "kitchen_name": "DIGISMART 4 JARS 750 W Mixer Grinder",
+    "kitchen_description": "Power Consumption: 750 W4 JarsChutney JarJuicing2 Year Assured Replacement Warranty Of Motor From Our Authorized Service Center Only",
+    "kitchen_price": "1379.00",
+    "kitchen_rating": "4.1",
+    "kitchen_image": "kitchen/14.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 15,
+  "fields": {
+    "kitchen_name": "Longway Powerful Motor for Grinding, Mixing, Juicing Up to 750 W Juicer Mixer Grinder",
+    "kitchen_description": "Power Consumption: 750 W4 JarsChutney JarJuicing2 Years Domestic Warranty (1 Year Standard Warranty + 1 Year Additional Warranty on Free Registration",
+    "kitchen_price": "1476.00",
+    "kitchen_rating": "4.5",
+    "kitchen_image": "kitchen/15.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 16,
+  "fields": {
+    "kitchen_name": "SUPERSTUD Blender Juicer Mixer Rechargeable",
+    "kitchen_description": "Power Consumption: 50 W2 JarsChutney JarJuicingDOMESTIC",
+    "kitchen_price": "848.00",
+    "kitchen_rating": "4.1",
+    "kitchen_image": "kitchen/16.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 17,
+  "fields": {
+    "kitchen_name": "Butterfly Nexo Food Processor 750 W Juicer Mixer Grinder",
+    "kitchen_description": "Power Consumption: 750 W6 JarsChutney JarJuicing2 Years Warranty",
+    "kitchen_price": "6999.00",
+    "kitchen_rating": "4.2",
+    "kitchen_image": "kitchen/17.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 18,
+  "fields": {
+    "kitchen_name": "Voltas Beko by A Tata Product Powerful with",
+    "kitchen_description": "Power Consumption: 500 W3 JarsChutney Jar1 Year Comprehensive and 2 Years Motor Warranty",
+    "kitchen_price": "1799.00",
+    "kitchen_rating": "3.8",
+    "kitchen_image": "kitchen/18.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 19,
+  "fields": {
+    "kitchen_name": "YAMA IMPEX MINI MIXTURE 350W 200 W Mixer Grinder",
+    "kitchen_description": "Power Consumption: 200 W1 JarNA",
+    "kitchen_price": "498.00",
+    "kitchen_rating": "4",
+    "kitchen_image": "kitchen/19.jpg"
+  }
+},
+{
+  "model": "APP.kitchen",
+  "pk": 20,
+  "fields": {
+    "kitchen_name": "EVERSYS Mixer Grinder Machine 240 W Mixer Grinder",
+    "kitchen_description": "Power Consumption: 240 W1 JarNA",
+    "kitchen_price": "449.00",
+    "kitchen_rating": "4.3",
+    "kitchen_image": "kitchen/20.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 1,
+  "fields": {
+    "rice_cooker_name": "Pigeon JOY SINGLE POT \nAUTOMATIC MULTI COOKER WARMER El...",
+    "rice_cooker_description": "1 L, White",
+    "rice_cooker_price": "1300.00",
+    "rice_cooker_rating": "4",
+    "rice_cooker_image": "rice_cooker/1.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 2,
+  "fields": {
+    "rice_cooker_name": "Pigeon joy (with ss lid) - 1.8 l (single pot) Electric ...",
+    "rice_cooker_description": "1.8 L, White",
+    "rice_cooker_price": "1899.00",
+    "rice_cooker_rating": "4",
+    "rice_cooker_image": "rice_cooker/2.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 3,
+  "fields": {
+    "rice_cooker_name": "Pigeon Joy 2 Pot Electric Rice Cooker with Steaming Fea...",
+    "rice_cooker_description": "1 L, White, Pack of 6",
+    "rice_cooker_price": "2658.00",
+    "rice_cooker_rating": "4",
+    "rice_cooker_image": "rice_cooker/3.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 4,
+  "fields": {
+    "rice_cooker_name": "Pigeon JOY SINGLE POT \nAUTOMATIC MULTI COOKER WARMER El...",
+    "rice_cooker_description": "1 L, White",
+    "rice_cooker_price": "1300.00",
+    "rice_cooker_rating": "4",
+    "rice_cooker_image": "rice_cooker/4.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 5,
+  "fields": {
+    "rice_cooker_name": "Prestige Atlas Delight Electric Rice Cooker with Steami...",
+    "rice_cooker_description": "1.8 L, Blue",
+    "rice_cooker_price": "2299.00",
+    "rice_cooker_rating": "4",
+    "rice_cooker_image": "rice_cooker/5.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 6,
+  "fields": {
+    "rice_cooker_name": "V-Guard VRC 2.8 C with 2 Pots Electric Rice Cooker with...",
+    "rice_cooker_description": "2.8 L, Blue",
+    "rice_cooker_price": "3561.00",
+    "rice_cooker_rating": "4.2",
+    "rice_cooker_image": "rice_cooker/6.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 7,
+  "fields": {
+    "rice_cooker_name": "V-Guard VRC 1.8C with 2 Pots Electric Rice Cooker",
+    "rice_cooker_description": "1.8 L, White, Floral Pattern",
+    "rice_cooker_price": "2699.00",
+    "rice_cooker_rating": "4.2",
+    "rice_cooker_image": "rice_cooker/7.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 8,
+  "fields": {
+    "rice_cooker_name": "Prestige Atlas Delight Electric Rice Cooker",
+    "rice_cooker_description": "1.5 L, Blue",
+    "rice_cooker_price": "2399.00",
+    "rice_cooker_rating": "4",
+    "rice_cooker_image": "rice_cooker/8.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 9,
+  "fields": {
+    "rice_cooker_name": "Pigeon joy (with ss lid) - 1.8 l (single pot) Electric ...",
+    "rice_cooker_description": "1.8 L, White",
+    "rice_cooker_price": "1899.00",
+    "rice_cooker_rating": "4",
+    "rice_cooker_image": "rice_cooker/9.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 10,
+  "fields": {
+    "rice_cooker_name": "Prestige Atlas Delight Electric Rice Cooker",
+    "rice_cooker_description": "1.5 L, Blue",
+    "rice_cooker_price": "2399.00",
+    "rice_cooker_rating": "4",
+    "rice_cooker_image": "rice_cooker/10.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 11,
+  "fields": {
+    "rice_cooker_name": "ULTRON 2.8L Electric Rice Cooker Nuocook, with Double A...",
+    "rice_cooker_description": "2.8 L, Blue",
+    "rice_cooker_price": "2691.00",
+    "rice_cooker_rating": "4.1",
+    "rice_cooker_image": "rice_cooker/11.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 12,
+  "fields": {
+    "rice_cooker_name": "ULTRON HomeAppliancesltd Nuocook Aluminium Electric Ric...",
+    "rice_cooker_description": "1 L, Red",
+    "rice_cooker_price": "1680.00",
+    "rice_cooker_rating": "4",
+    "rice_cooker_image": "rice_cooker/12.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 13,
+  "fields": {
+    "rice_cooker_name": "NowExp 1.8L Multipurpose Electric Cooker with Steamer -...",
+    "rice_cooker_description": "1.8 L, Beige",
+    "rice_cooker_price": "1009.00",
+    "rice_cooker_rating": "4.1",
+    "rice_cooker_image": "rice_cooker/13.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 14,
+  "fields": {
+    "rice_cooker_name": "Prestige 42326 Travel Cooker, Egg Boiler, Food Steamer",
+    "rice_cooker_description": "1.5 L, Navy Blue, Pack of 2",
+    "rice_cooker_price": "2125.00",
+    "rice_cooker_rating": "3.8",
+    "rice_cooker_image": "rice_cooker/14.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 15,
+  "fields": {
+    "rice_cooker_name": "Pigeon 14930 Electric Rice Cooker with Steaming Feature",
+    "rice_cooker_description": "1.8 L, Red, Pack of 5",
+    "rice_cooker_price": "1899.00",
+    "rice_cooker_rating": "4",
+    "rice_cooker_image": "rice_cooker/15.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 16,
+  "fields": {
+    "rice_cooker_name": "Panasonic SR-WA10E Electric Rice Cooker",
+    "rice_cooker_description": "1 L, Black",
+    "rice_cooker_price": "2094.00",
+    "rice_cooker_rating": "4",
+    "rice_cooker_image": "rice_cooker/16.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 17,
+  "fields": {
+    "rice_cooker_name": "CUCKOO Dum Cooking, 3D Heating & 10Hrs Keep Warm Serves...",
+    "rice_cooker_description": "7 L, Grey",
+    "rice_cooker_price": "6963.00",
+    "rice_cooker_rating": "4.7",
+    "rice_cooker_image": "rice_cooker/17.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 18,
+  "fields": {
+    "rice_cooker_name": "CUCKOO Electric Rice Cooker 1.8 Litre 10 Cups Uncooked ...",
+    "rice_cooker_description": "1.8 L, Black",
+    "rice_cooker_price": "3182.00",
+    "rice_cooker_rating": "4.1",
+    "rice_cooker_image": "rice_cooker/18.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 19,
+  "fields": {
+    "rice_cooker_name": "Greenchef Carlo Ace Single Pot Electric Rice Cooker wit...",
+    "rice_cooker_description": "1.8 L, Red",
+    "rice_cooker_price": "1599.00",
+    "rice_cooker_rating": "4",
+    "rice_cooker_image": "rice_cooker/19.jpg"
+  }
+},
+{
+  "model": "APP.rice_cookers",
+  "pk": 20,
+  "fields": {
+    "rice_cooker_name": "ULTRON 2.8L Electric Rice Cooker Nuocook, with Double A...",
+    "rice_cooker_description": "2.8 L, Red",
+    "rice_cooker_price": "2599.00",
+    "rice_cooker_rating": "4.1",
+    "rice_cooker_image": "rice_cooker/20.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 1,
+  "fields": {
+    "furniture_name": "Mintwud From Pepperfry Mason Velvet Upholstered without...",
+    "furniture_description": "Finish Color - Dark Grey, Delivery Condition - Knock Down",
+    "furniture_price": "11829.00",
+    "furniture_rating": "4.2",
+    "furniture_image": "furniture/1.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 2,
+  "fields": {
+    "furniture_name": "Sahni portable European style (Modern) folding Metal Si...",
+    "furniture_description": "Finish Color - Glossy black, Delivery Condition - Pre-assembled",
+    "furniture_price": "7182.00",
+    "furniture_rating": "4",
+    "furniture_image": "furniture/2.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 3,
+  "fields": {
+    "furniture_name": "Flipkart Perfect Homes Carol Engineered Wood Queen Bed,...",
+    "furniture_description": "Finish Color - Columbia Walnut SIB, Delivery Condition - Knock Down",
+    "furniture_price": "9999.00",
+    "furniture_rating": "4",
+    "furniture_image": "furniture/3.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 4,
+  "fields": {
+    "furniture_name": "Wakefit Engineered Wood King Box Bed, 223 cm x 191 cm (...",
+    "furniture_description": "Finish Color - Columbian Walnut, Delivery Condition - Knock Down",
+    "furniture_price": "18288.00",
+    "furniture_rating": "4.1",
+    "furniture_image": "furniture/4.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 5,
+  "fields": {
+    "furniture_name": "Interio by Godrej Ewa Engineered Wood Queen Box Bed, 20...",
+    "furniture_description": "Finish Color - Brown, Delivery Condition - Knock Down",
+    "furniture_price": "16790.00",
+    "furniture_rating": "4.4",
+    "furniture_image": "furniture/5.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 6,
+  "fields": {
+    "furniture_name": "Wakefit Orion Engineered Wood King Hydraulic Bed, 223 c...",
+    "furniture_description": "Finish Color - Bed (Columbian Walnut), Upholstery (Omega Grey), Hydraulic Storage, Delivery Condition - Knock Down",
+    "furniture_price": "25698.00",
+    "furniture_rating": "4.2",
+    "furniture_image": "furniture/6.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 7,
+  "fields": {
+    "furniture_name": "WoodLab Sheesham Wood King Bed With Drawers Storage/Woo...",
+    "furniture_description": "Finish Color - Natural-01, Delivery Condition - DIY(Do-It-Yourself)",
+    "furniture_price": "33599.00",
+    "furniture_rating": "4.2",
+    "furniture_image": "furniture/7.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 8,
+  "fields": {
+    "furniture_name": "Sahni Portable furniture Iron Metal Glossy Finish Singl...",
+    "furniture_description": "Finish Color - Glossy black, Delivery Condition - Pre-assembled",
+    "furniture_price": "7033.00",
+    "furniture_rating": "3.4",
+    "furniture_image": "furniture/8.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 9,
+  "fields": {
+    "furniture_name": "SPRINGTEK Folding Rollaway with 6 inches Mattress Metal...",
+    "furniture_description": "Finish Color - Black,  (Mattress Included), Delivery Condition - Pre-assembled",
+    "furniture_price": "11999.00",
+    "furniture_rating": "4.2",
+    "furniture_image": "furniture/9.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 10,
+  "fields": {
+    "furniture_name": "Flipkart Perfect Homes Metal Queen Bed, 205.74 cm x 158...",
+    "furniture_description": "Finish Color - Black, Delivery Condition - DIY(Do-It-Yourself)",
+    "furniture_price": "9828.00",
+    "furniture_rating": "4.3",
+    "furniture_image": "furniture/10.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 11,
+  "fields": {
+    "furniture_name": "Banshi Solid Wood Single Diwan Bed with Storage Box for...",
+    "furniture_description": "Finish Color - Honey, Delivery Condition - DIY(Do-It-Yourself)",
+    "furniture_price": "18199.00",
+    "furniture_rating": "4.5",
+    "furniture_image": "furniture/11.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 12,
+  "fields": {
+    "furniture_name": "Sahni Sahni portable furniture Metal Double Bed, 188 cm...",
+    "furniture_description": "Finish Color - glossy black, Delivery Condition - Pre-assembled",
+    "furniture_price": "10557.00",
+    "furniture_rating": "4.4",
+    "furniture_image": "furniture/12.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 13,
+  "fields": {
+    "furniture_name": "CASPIAN Deewan, Wooden Box Bed || Bed with Box Storage ...",
+    "furniture_description": "Finish Color - Walnut Finish, Delivery Condition - Pre-assembled",
+    "furniture_price": "7469.00",
+    "furniture_rating": "4.3",
+    "furniture_image": "furniture/13.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 14,
+  "fields": {
+    "furniture_name": "Wakefit Taurus Engineered Wood King Box Bed, 190 cm x 1...",
+    "furniture_description": "Finish Color - Columbia walnut, Delivery Condition - Knock Down",
+    "furniture_price": "13488.00",
+    "furniture_rating": "4.7",
+    "furniture_image": "furniture/14.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 15,
+  "fields": {
+    "furniture_name": "Wakefit Algol Engineered Wood Queen Box Bed, 210 cm x 1...",
+    "furniture_description": "Finish Color - Wenge, Delivery Condition - Knock Down",
+    "furniture_price": "16806.00",
+    "furniture_rating": "3.3",
+    "furniture_image": "furniture/15.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 16,
+  "fields": {
+    "furniture_name": "Delite Kom Halo Foldable Metal Queen Bed (6.7x5ft) | He...",
+    "furniture_description": "Finish Color - Black, Delivery Condition - Pre-assembled",
+    "furniture_price": "11535.00",
+    "furniture_rating": "3.8",
+    "furniture_image": "furniture/16.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 17,
+  "fields": {
+    "furniture_name": "Mintwud from Pepperfry Taro Wooden King Bed/Wooden Bed ...",
+    "furniture_description": "Finish Color - Walnut, Delivery Condition - Knock Down",
+    "furniture_price": "28399.00",
+    "furniture_rating": "4.3",
+    "furniture_image": "furniture/17.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 18,
+  "fields": {
+    "furniture_name": "Mintwud From Pepperfry Ryouta Upholstered King Bed with...",
+    "furniture_description": "Finish Color - Wenge, Delivery Condition - Knock Down",
+    "furniture_price": "19849.00",
+    "furniture_rating": "4",
+    "furniture_image": "furniture/18.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 19,
+  "fields": {
+    "furniture_name": "NEUDOT TATUM Queen Engineered Wood Queen Box Bed, 217 c...",
+    "furniture_description": "Finish Color - TEAK, Delivery Condition - Knock Down",
+    "furniture_price": "13999.00",
+    "furniture_rating": "5",
+    "furniture_image": "furniture/19.jpg"
+  }
+},
+{
+  "model": "APP.furniture",
+  "pk": 20,
+  "fields": {
+    "furniture_name": "Wakefit TAURUS Engineered Wood King Bed, 191 cm x 210 c...",
+    "furniture_description": "Finish Color - Columbian Walnut, Delivery Condition - Knock Down",
+    "furniture_price": "15308.00",
+    "furniture_rating": "1",
+    "furniture_image": "furniture/20.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 1,
+  "fields": {
+    "furniture_name": "Wakefit Gravita Ergonomic Chair for Work | Single Lock ...",
+    "furniture_description": "Blue, Sea Green, DIY(Do-It-Yourself)",
+    "furniture_price": "5499.00",
+    "furniture_rating": "4.4",
+    "furniture_image": "table/1.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 2,
+  "fields": {
+    "furniture_name": "IAFA Diego Mid Back Ergonomic Office Heavy Duty Black M...",
+    "furniture_description": "Black, Optional Installation Available",
+    "furniture_price": "2799.00",
+    "furniture_rating": "3.9",
+    "furniture_image": "table/2.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 3,
+  "fields": {
+    "furniture_name": "IAFA Diego Mid Back Ergonomic Office Heavy Duty Black M...",
+    "furniture_description": "Black, Grey, Optional Installation Available",
+    "furniture_price": "2799.00",
+    "furniture_rating": "3.9",
+    "furniture_image": "table/3.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 4,
+  "fields": {
+    "furniture_name": "AVRO furniture Plastic Outdoor Chair",
+    "furniture_description": "Brown, Pre-assembled",
+    "furniture_price": "834.00",
+    "furniture_rating": "4.2",
+    "furniture_image": "table/4.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 5,
+  "fields": {
+    "furniture_name": "SRI GAYATHRI POLYMERS Plastic Outdoor Chair",
+    "furniture_description": "White, Pre-assembled",
+    "furniture_price": "998.00",
+    "furniture_rating": "4.3",
+    "furniture_image": "table/5.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 6,
+  "fields": {
+    "furniture_name": "IAFA Diego Mid Back Ergonomic Office Heavy Duty Black M...",
+    "furniture_description": "Black, Grey, Optional Installation Available",
+    "furniture_price": "2799.00",
+    "furniture_rating": "3.9",
+    "furniture_image": "table/6.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 7,
+  "fields": {
+    "furniture_name": "NPM NATIONAL PHANTOM Plastic Chair | Premium Arm Chair ...",
+    "furniture_description": "Brown Teakwood, Pre-assembled",
+    "furniture_price": "998.00",
+    "furniture_rating": "4",
+    "furniture_image": "table/7.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 8,
+  "fields": {
+    "furniture_name": "AshandRoh Zero Gravity Relax Chair For Lounge,Easy Chai...",
+    "furniture_description": "GREY, BLACK, Pre-assembled",
+    "furniture_price": "3506.00",
+    "furniture_rating": "4.3",
+    "furniture_image": "table/8.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 9,
+  "fields": {
+    "furniture_name": "ARLAVYA Mario Model for Home, Garden, Office, Cafeteria...",
+    "furniture_description": "Brown, Set of 6, Pre-assembled",
+    "furniture_price": "3119.00",
+    "furniture_rating": "4.2",
+    "furniture_image": "table/9.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 10,
+  "fields": {
+    "furniture_name": "HOMIBOSS Plastic chairs set of 6 for office, home, offi...",
+    "furniture_description": "BROWN, DIY(Do-It-Yourself)",
+    "furniture_price": "3159.00",
+    "furniture_rating": "4.2",
+    "furniture_image": "table/10.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 11,
+  "fields": {
+    "furniture_name": "BLAPOXE Portable Folding Camping Chair with Arm Rest Cu...",
+    "furniture_description": "Green, Set of 2, Pre-assembled",
+    "furniture_price": "1733.00",
+    "furniture_rating": "3.9",
+    "furniture_image": "table/11.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 12,
+  "fields": {
+    "furniture_name": "zidle Aplha revolving chair Leatherette Office Adjustab...",
+    "furniture_description": "Brown, Pre-assembled",
+    "furniture_price": "3923.00",
+    "furniture_rating": "3.3",
+    "furniture_image": "table/12.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 13,
+  "fields": {
+    "furniture_name": "SRI GAYATHRI POLYMERS Comfortable Seating for Home & Li...",
+    "furniture_description": "BROWN, Set of 2, Pre-assembled",
+    "furniture_price": "998.00",
+    "furniture_rating": "4.1",
+    "furniture_image": "table/13.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 14,
+  "fields": {
+    "furniture_name": "IAFA Diego Mid Back Ergonomic Office Heavy Duty Black M...",
+    "furniture_description": "Black, Optional Installation Available",
+    "furniture_price": "2799.00",
+    "furniture_rating": "3.9",
+    "furniture_image": "table/14.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 15,
+  "fields": {
+    "furniture_name": "SRI GAYATHRI POLYMERS Premium Web Design Plastic Chair|...",
+    "furniture_description": "Blue, Pre-assembled",
+    "furniture_price": "998.00",
+    "furniture_rating": "4.3",
+    "furniture_image": "table/15.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 16,
+  "fields": {
+    "furniture_name": "SRI GAYATHRI POLYMERS Premium Plastic Armless Chair|Str...",
+    "furniture_description": "Brown, Set of 2, Pre-assembled",
+    "furniture_price": "998.00",
+    "furniture_rating": "4.1",
+    "furniture_image": "table/16.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 17,
+  "fields": {
+    "furniture_name": "WOODART FURNITURE C-2438 Solid Wood Dining Chair",
+    "furniture_description": "Set of 2, Finish Color - TEAKWOOD MALAMITE",
+    "furniture_price": "13056.00",
+    "furniture_rating": "4.6",
+    "furniture_image": "table/17.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 18,
+  "fields": {
+    "furniture_name": "HAVYA Premium Accent Chair Fabric Outdoor Chair",
+    "furniture_description": "Pink, Set of 2, DIY(Do-It-Yourself)",
+    "furniture_price": "6808.00",
+    "furniture_rating": "3.7",
+    "furniture_image": "table/18.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 19,
+  "fields": {
+    "furniture_name": "Patiofy Plastic Chair, Arm Chair for Home, Living Room ...",
+    "furniture_description": "Brown, Set of 2, Pre-assembled",
+    "furniture_price": "999.00",
+    "furniture_rating": "4.4",
+    "furniture_image": "table/19.jpg"
+  }
+},
+{
+  "model": "APP.table",
+  "pk": 20,
+  "fields": {
+    "furniture_name": "SRI GAYATHRI POLYMERS Armless Plastic Chair|Strong Back...",
+    "furniture_description": "Brown And Red, Pre-assembled",
+    "furniture_price": "747.00",
+    "furniture_rating": "4.2",
+    "furniture_image": "table/20.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 1,
+  "fields": {
+    "furniture_name": "MINARA Makeup Brush Applicator Set of 15 with Premium L...",
+    "furniture_description": "Pack of 15",
+    "furniture_price": "186.00",
+    "furniture_rating": "4.3",
+    "furniture_image": "beauty/1.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 2,
+  "fields": {
+    "furniture_name": "beauty Wide Leg Women Dark Blue Jeans",
+    "furniture_description": "Blue",
+    "furniture_price": "606.00",
+    "furniture_rating": "3.8",
+    "furniture_image": "beauty/2.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 3,
+  "fields": {
+    "furniture_name": "beauty Women Nighty",
+    "furniture_description": "Pack of 15",
+    "furniture_price": "411.00",
+    "furniture_rating": "3.8",
+    "furniture_image": "beauty/3.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 4,
+  "fields": {
+    "furniture_name": "MINARA Makeup Brush Applicator Set of 15 with Premium L...",
+    "furniture_description": "Pack of 12",
+    "furniture_price": "186.00",
+    "furniture_rating": "4.3",
+    "furniture_image": "beauty/4.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 5,
+  "fields": {
+    "furniture_name": "Beauty Phoria SOFT BRISTLES WITH EXTRA COVERAGE MAKEUP ...",
+    "furniture_description": "Banana, 28 g",
+    "furniture_price": "112.00",
+    "furniture_rating": "4.4",
+    "furniture_image": "beauty/5.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 6,
+  "fields": {
+    "furniture_name": "SWISS BEAUTY Bake It Away Loose Powder | Lightweight Se...",
+    "furniture_description": "Pack of 13",
+    "furniture_price": "246.00",
+    "furniture_rating": "4.1",
+    "furniture_image": "beauty/6.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 7,
+  "fields": {
+    "furniture_name": "FIRST BEAUTY 13 Pcs Professional Makeup Brush Set with ...",
+    "furniture_description": "Pack of 18",
+    "furniture_price": "207.00",
+    "furniture_rating": "4",
+    "furniture_image": "beauty/7.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 8,
+  "fields": {
+    "furniture_name": "Beauty Mahal Makeup Brush & Puff Combo",
+    "furniture_description": "Natural Nude, 40 ml",
+    "furniture_price": "148.00",
+    "furniture_rating": "4.3",
+    "furniture_image": "beauty/8.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 9,
+  "fields": {
+    "furniture_name": "Beauty Berry Pro Coverage Real Base Oil-Free Lightweigh...",
+    "furniture_description": "Pink",
+    "furniture_price": "275.00",
+    "furniture_rating": "4.4",
+    "furniture_image": "beauty/9.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 10,
+  "fields": {
+    "furniture_name": "beauty Women Nighty",
+    "furniture_description": "150 ml",
+    "furniture_price": "757.00",
+    "furniture_rating": "4.5",
+    "furniture_image": "beauty/10.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 11,
+  "fields": {
+    "furniture_name": "Simple Kind To Skin Refreshing Facial Wash Face Wash",
+    "furniture_description": "Black",
+    "furniture_price": "307.00",
+    "furniture_rating": "3.7",
+    "furniture_image": "beauty/11.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 12,
+  "fields": {
+    "furniture_name": "Lakmé 9to5 Eyeconic Liquid Eyeliner Intense Black 4.5 m...",
+    "furniture_description": "75 g",
+    "furniture_price": "130.00",
+    "furniture_rating": "3.8",
+    "furniture_image": "beauty/12.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 13,
+  "fields": {
+    "furniture_name": "Keauty Beauty Gel  Face Wash",
+    "furniture_description": "Peach",
+    "furniture_price": "165.00",
+    "furniture_rating": "3.6",
+    "furniture_image": "beauty/13.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 14,
+  "fields": {
+    "furniture_name": "beautyblender Face Sponge",
+    "furniture_description": "Black, 0.3 g",
+    "furniture_price": "88.00",
+    "furniture_rating": "4.2",
+    "furniture_image": "beauty/14.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 15,
+  "fields": {
+    "furniture_name": "beautyblender Modernize The Way You Make Up Sponge",
+    "furniture_description": "Pack of 17",
+    "furniture_price": "98.00",
+    "furniture_rating": "4.2",
+    "furniture_image": "beauty/15.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 16,
+  "fields": {
+    "furniture_name": "beautyblender Foundation Sponge",
+    "furniture_description": "Pack of 13",
+    "furniture_price": "76.00",
+    "furniture_rating": "3.8",
+    "furniture_image": "beauty/16.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 17,
+  "fields": {
+    "furniture_name": "Lakmé Unreal Blurfect Primer, Mattifies & Blurs Pores P...",
+    "furniture_description": "Maroon",
+    "furniture_price": "189.00",
+    "furniture_rating": "3.9",
+    "furniture_image": "beauty/17.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 18,
+  "fields": {
+    "furniture_name": "SWISS BEAUTY You & Eye Power Black Kajal | Waterproof |...",
+    "furniture_description": "99.01 ml",
+    "furniture_price": "118.00",
+    "furniture_rating": "4.2",
+    "furniture_image": "beauty/18.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 19,
+  "fields": {
+    "furniture_name": "beautyblender PURE blender (single)",
+    "furniture_description": "Pack of 13",
+    "furniture_price": "88.00",
+    "furniture_rating": "4.4",
+    "furniture_image": "beauty/19.jpg"
+  }
+},
+{
+  "model": "APP.beauty",
+  "pk": 20,
+  "fields": {
+    "furniture_name": "FIRST BEAUTY Beauty Essentials Brush Kit",
+    "furniture_description": "Pack of 13",
+    "furniture_price": "169.00",
+    "furniture_rating": "4.2",
+    "furniture_image": "beauty/20.jpg"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.114Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "20",
+    "object_repr": "Mivi One 5G (Blue, 128 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.114Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "19",
+    "object_repr": "LAVA Virat V1 5G (Arya Blue, 64 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.114Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "18",
+    "object_repr": "Vivo T4 Lite 5G (Prism Blue 2026) ( 4GB 64GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.114Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "17",
+    "object_repr": "Ai+ Nova 2 Neo 5G (Blue, 128 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.114Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "16",
+    "object_repr": "Ai+ Pulse 2 FE (Green, 64 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.114Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "15",
+    "object_repr": "Samsung Galaxy S25 FE 5G (Jetblack, 128 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.115Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "14",
+    "object_repr": "REDMI Note 15 SE 5G Snapdragon (Crimson Reserve, 128 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.115Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "13",
+    "object_repr": "HMD Vibe2 5G (Nordic Blue, 128 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 9,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.115Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "12",
+    "object_repr": "Samsung Galaxy S25 5G Snapdragon (Mint, 128 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 10,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.115Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "11",
+    "object_repr": "Samsung Galaxy S25 5G Snapdragon (Icyblue, 128 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 11,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.115Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "10",
+    "object_repr": "vivo T5 Lite 44W 5G (Twilight Shadow, 64 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 12,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.115Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "9",
+    "object_repr": "Apple iPhone 17 (Lavender, 256 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 13,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.115Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "8",
+    "object_repr": "Apple iPhone 17 (White, 256 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 14,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.115Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "7",
+    "object_repr": "Nothing Phone (4b) (White, 128 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 15,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.115Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "6",
+    "object_repr": "Samsung Galaxy S25 5G Snapdragon (Silver Shadow, 128 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 16,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.115Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "5",
+    "object_repr": "OPPO K14 Plus 5G (Star White, 128 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 17,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.115Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "4",
+    "object_repr": "Apple iPhone 17 (Black, 256 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 18,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.115Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "3",
+    "object_repr": "Ai+ Pulse 2 FE (Blue, 64 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 19,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.115Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "2",
+    "object_repr": "BOLTT ACE 5G (Midnight Black, 128 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 20,
+  "fields": {
+    "action_time": "2026-10-19T11:08:56.115Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "shoes"
+    ],
+    "object_id": "1",
+    "object_repr": "BOLTT EVO (Sky Blue, 64 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 21,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "40",
+    "object_repr": "HP 15 (i5 14th Gen) Intel Core 5 120U - (16 GB/512 GB SSD/Windows 11 Home) 15-Fd0640TU / 15-Fd0682TU /...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 22,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "39",
+    "object_repr": "Acer Aspire 7 Intel Core 5 210H - (16 GB/512 GB SSD/Windows 11 Home/4 GB Graphics/NVIDIA GeForce RTX 3...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 23,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "38",
+    "object_repr": "ASUS ExpertBook P1 with 1 Yr ADP (i3 14th Gen) Intel Core 3 100U - (16 GB/512 GB SSD/Windows 11 Home) ...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 24,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "37",
+    "object_repr": "MSI Modern 14 AMD Ryzen 5 Hexa Core 7430U - (8 GB/512 GB SSD/Windows 11 Home) Modern 14 C7M-105IN Busi...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 25,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "36",
+    "object_repr": "HP 15 Intel Core 5 120U - (24 GB/512 GB SSD/Windows 11 Home) 15-fd0262TU Thin and Light Laptop",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 26,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "35",
+    "object_repr": "Primebook 2 Pro (2026) in-Built AI MediaTek Helio G99 (MT8781) - (8 GB/128 GB/Android 15) PBG9914128#4...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 27,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "34",
+    "object_repr": "Apple Macbook Neo A18 Pro(2026) A18 Pro - (8 GB/256 GB SSD/Tahoe) MHFD4HN/A.MHFD4HN/A",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 28,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "33",
+    "object_repr": "MSI Modern 14 AMD Ryzen 5 Hexa Core 7430U - (8 GB/512 GB SSD/Windows 11 Home) Modern 14 C7M-105IN Busi...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 29,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "32",
+    "object_repr": "ASUS ExpertBook P1 Intel Core 3 100U - (8 GB/512 GB SSD/Windows 11 Home) P1403CVAYB-S62421WS Thin and ...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 30,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "31",
+    "object_repr": "MICROSOFT Surface Pro 12\" Core 8 with Microsoft 365 for 6 Months* Snapdragon X Plus - (16 GB/256 GB SS...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 31,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "30",
+    "object_repr": "DELL Alienware 15 AMD Ryzen 7 260 - (16 GB/512 GB SSD/Windows 11 Home/6 GB Graphics/NVIDIA GeForce RTX...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 32,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "29",
+    "object_repr": "ASUS ExpertBook P1 with 1 Yr ADP (i5 14th Gen) Intel Core 5 210H - (16 GB/512 GB SSD/Windows 11 Home) ...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 33,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "28",
+    "object_repr": "MOTOROLA Motobook 60 Full Metal WUXGA OLED (i5 14th Gen) Intel Core 5 210H - (16 GB/512 GB SSD/Windows...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 34,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "27",
+    "object_repr": "Lenovo 100e Chromebook Gen 4 MediaTek Kompanio 520 - (4 GB/32 GB EMMC Storage/Chrome OS) 100e Chromebo...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 35,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "26",
+    "object_repr": "ASUS Vivobook 14 (2025) with Office 2024 + M365 Basic*, AI PC, Backlit Keyboard, Intel Core Ultra 5 22...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 36,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "25",
+    "object_repr": "HP Victus Intel Core i5 13th Gen 13420 H - (16 GB/512 GB SSD/Windows 11 Home/6 GB Graphics/NVIDIA GeFo...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 37,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "24",
+    "object_repr": "Acer Aspire 14 AMD Ryzen 3 3200U - (8 GB/512 GB SSD/Windows 11 Home) AS14-39 Notebook",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 38,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "23",
+    "object_repr": "Samsung Galaxy Book4 Metal Intel Core i5 13th Gen 1335U - (16 GB/512 GB SSD/Windows 11 Home) NP750XGJ ...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 39,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "22",
+    "object_repr": "ASUS ExpertBook P1 Intel Core 3 100U - (8 GB/512 GB SSD/Windows 11 Home) P1503CVAYB-S73384WS Thin and ...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 40,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "21",
+    "object_repr": "MOTOROLA Motobook 60 Full Metal WUXGA OLED (i5 14th Gen) Intel Core 5 210H - (16 GB/512 GB SSD/Windows...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 41,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "20",
+    "object_repr": "Samsung Galaxy Book4 Metal Intel Core i7 13th Gen 1355U - (16 GB/512 GB SSD/Windows 11 Home) NP750XGJ-...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 42,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "19",
+    "object_repr": "HP 15 (i5 14th Gen) Intel Core 5 120U - (16 GB/512 GB SSD/Windows 11 Home) 15-Fd0640TU / 15-Fd0682TU /...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 43,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "18",
+    "object_repr": "ASUS ExpertBook P1 with 1 Yr ADP (i3 14th Gen) Intel Core 3 100U - (16 GB/512 GB SSD/Windows 11 Home) ...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 44,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "17",
+    "object_repr": "MSI Modern 14 AMD Ryzen 5 Hexa Core 7430U - (8 GB/512 GB SSD/Windows 11 Home) Modern 14 C7M-105IN Busi...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 45,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "16",
+    "object_repr": "Acer Aspire 7 Intel Core 5 210H - (16 GB/512 GB SSD/Windows 11 Home/4 GB Graphics/NVIDIA GeForce RTX 3...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 46,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "15",
+    "object_repr": "HP 15 Intel Core 5 120U - (24 GB/512 GB SSD/Windows 11 Home) 15-fd0262TU Thin and Light Laptop",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 47,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "14",
+    "object_repr": "Apple Macbook Neo A18 Pro(2026) A18 Pro - (8 GB/256 GB SSD/Tahoe) MHFF4HN/A.MHFF4HN/A",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 48,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "13",
+    "object_repr": "MSI Modern 14 AMD Ryzen 5 Hexa Core 7430U - (8 GB/512 GB SSD/Windows 11 Home) Modern 14 C7M-105IN Busi...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 49,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "12",
+    "object_repr": "MICROSOFT Surface Pro 12\" Core 8 with Microsoft 365 for 6 Months* Snapdragon X Plus - (16 GB/256 GB SS...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 50,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "11",
+    "object_repr": "ASUS ExpertBook P1 Intel Core 3 100U - (8 GB/512 GB SSD/Windows 11 Home) P1403CVAYB-S62421WS Thin and ...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 51,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "10",
+    "object_repr": "DELL Alienware 15 AMD Ryzen 7 260 - (16 GB/512 GB SSD/Windows 11 Home/6 GB Graphics/NVIDIA GeForce RTX...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 52,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "9",
+    "object_repr": "MOTOROLA Motobook 60 Full Metal WUXGA OLED (i5 14th Gen) Intel Core 5 210H - (16 GB/512 GB SSD/Windows...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 53,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "8",
+    "object_repr": "ASUS ExpertBook P1 with 1 Yr ADP (i5 14th Gen) Intel Core 5 210H - (16 GB/512 GB SSD/Windows 11 Home) ...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 54,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "7",
+    "object_repr": "Lenovo 100e Chromebook Gen 4 MediaTek Kompanio 520 - (4 GB/32 GB EMMC Storage/Chrome OS) 100e Chromebo...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 55,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "6",
+    "object_repr": "ASUS Vivobook 14 (2025) with Office 2024 + M365 Basic*, AI PC, Backlit Keyboard, Intel Core Ultra 5 22...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 56,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "5",
+    "object_repr": "HP Victus Intel Core i5 13th Gen 13420 H - (16 GB/512 GB SSD/Windows 11 Home/6 GB Graphics/NVIDIA GeFo...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 57,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "4",
+    "object_repr": "Acer Aspire 14 AMD Ryzen 3 3200U - (8 GB/512 GB SSD/Windows 11 Home) AS14-39 Notebook",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 58,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "3",
+    "object_repr": "Samsung Galaxy Book4 Metal Intel Core i5 13th Gen 1335U - (16 GB/512 GB SSD/Windows 11 Home) NP750XGJ ...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 59,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "2",
+    "object_repr": "ASUS ExpertBook P1 Intel Core 3 100U - (8 GB/512 GB SSD/Windows 11 Home) P1503CVAYB-S73384WS Thin and ...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 60,
+  "fields": {
+    "action_time": "2026-10-20T10:14:01.490Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "1",
+    "object_repr": "MOTOROLA Motobook 60 Full Metal WUXGA OLED (i5 14th Gen) Intel Core 5 210H - (16 GB/512 GB SSD/Windows...",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 61,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "20",
+    "object_repr": "Samsung Galaxy F07 (Green, 64 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 62,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "19",
+    "object_repr": "vivo T5 Lite 44W 5G (Wave Blue, 128 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 63,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "18",
+    "object_repr": "vivo T5 Lite 44W 5G (Wave Blue, 128 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 64,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "17",
+    "object_repr": "Vivo T4 Lite 5G (Prism Blue 2026) ( 4GB 64GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 65,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "16",
+    "object_repr": "HMD Vibe2 5G (Nordic Blue, 128 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 66,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "15",
+    "object_repr": "POCO C85x 5G (Elite Black, 64 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 67,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "14",
+    "object_repr": "LAVA Virat V1 5G (Sonar Gold, 64 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 68,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "13",
+    "object_repr": "Nothing Phone (4b) (White, 128 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 69,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "12",
+    "object_repr": "Samsung Galaxy S25 5G Snapdragon (Mint, 128 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 70,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "11",
+    "object_repr": "Samsung Galaxy S25 5G Snapdragon (Icyblue, 128 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 71,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "10",
+    "object_repr": "Samsung Galaxy A36 5G (Dark Blue, 256 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 72,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "9",
+    "object_repr": "Ai+ Pulse 2 FE (Blue, 64 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 73,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "8",
+    "object_repr": "Apple iPhone 17 (White, 256 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 74,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "7",
+    "object_repr": "vivo T5 Lite 44W 5G (Twilight Shadow, 64 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 75,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "6",
+    "object_repr": "Samsung Galaxy S25 5G Snapdragon (Navy, 128 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 76,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "5",
+    "object_repr": "Tecno Spark Go 3 (Ink Black, 64 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 77,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "4",
+    "object_repr": "Apple iPhone 17 (Black, 256 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 78,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "3",
+    "object_repr": "Apple iPhone 17 (Lavender, 256 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 79,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "2",
+    "object_repr": "BOLTT EVO (Sky Blue, 64 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 80,
+  "fields": {
+    "action_time": "2026-10-20T10:15:17.407Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "1",
+    "object_repr": "OPPO K14 Plus 5G (Star White, 128 GB)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 81,
+  "fields": {
+    "action_time": "2026-10-21T09:30:11.334Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "39",
+    "object_repr": "vivo T5 Lite 44W 5G (Wave Blue, 128 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 82,
+  "fields": {
+    "action_time": "2026-10-21T09:31:11.045Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "22",
+    "object_repr": "BOLTT EVO (Sky Blue, 64 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 83,
+  "fields": {
+    "action_time": "2026-10-21T09:31:24.826Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "21",
+    "object_repr": "OPPO K14 Plus 5G (Star White, 128 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 84,
+  "fields": {
+    "action_time": "2026-10-21T09:34:07.116Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "40",
+    "object_repr": "Samsung Galaxy F07 (Green, 64 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 85,
+  "fields": {
+    "action_time": "2026-10-21T09:34:12.853Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "39",
+    "object_repr": "vivo T5 Lite 44W 5G (Wave Blue, 128 GB)",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 86,
+  "fields": {
+    "action_time": "2026-10-21T09:34:23.475Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "38",
+    "object_repr": "vivo T5 Lite 44W 5G (Wave Blue, 128 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 87,
+  "fields": {
+    "action_time": "2026-10-21T09:34:35.831Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "37",
+    "object_repr": "Vivo T4 Lite 5G (Prism Blue 2026) ( 4GB 64GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 88,
+  "fields": {
+    "action_time": "2026-10-21T09:34:41.816Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "36",
+    "object_repr": "HMD Vibe2 5G (Nordic Blue, 128 GB)",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 89,
+  "fields": {
+    "action_time": "2026-10-21T09:34:54.273Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "35",
+    "object_repr": "POCO C85x 5G (Elite Black, 64 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 90,
+  "fields": {
+    "action_time": "2026-10-21T09:35:08.428Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "34",
+    "object_repr": "LAVA Virat V1 5G (Sonar Gold, 64 GB)",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 91,
+  "fields": {
+    "action_time": "2026-10-21T09:35:15.249Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "33",
+    "object_repr": "Nothing Phone (4b) (White, 128 GB)",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 92,
+  "fields": {
+    "action_time": "2026-10-21T09:35:27.387Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "32",
+    "object_repr": "Samsung Galaxy S25 5G Snapdragon (Mint, 128 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 93,
+  "fields": {
+    "action_time": "2026-10-21T09:35:37.592Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "31",
+    "object_repr": "Samsung Galaxy S25 5G Snapdragon (Icyblue, 128 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 94,
+  "fields": {
+    "action_time": "2026-10-21T09:35:48.748Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "30",
+    "object_repr": "Samsung Galaxy A36 5G (Dark Blue, 256 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 95,
+  "fields": {
+    "action_time": "2026-10-21T09:36:01.235Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "29",
+    "object_repr": "Ai+ Pulse 2 FE (Blue, 64 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 96,
+  "fields": {
+    "action_time": "2026-10-21T09:36:07.737Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "28",
+    "object_repr": "Apple iPhone 17 (White, 256 GB)",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 97,
+  "fields": {
+    "action_time": "2026-10-21T09:36:23.545Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "27",
+    "object_repr": "vivo T5 Lite 44W 5G (Twilight Shadow, 64 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 98,
+  "fields": {
+    "action_time": "2026-10-21T09:36:38.508Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "26",
+    "object_repr": "Samsung Galaxy S25 5G Snapdragon (Navy, 128 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 99,
+  "fields": {
+    "action_time": "2026-10-21T09:36:49.388Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "26",
+    "object_repr": "Samsung Galaxy S25 5G Snapdragon (Navy, 128 GB)",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 100,
+  "fields": {
+    "action_time": "2026-10-21T09:37:04.031Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "25",
+    "object_repr": "Tecno Spark Go 3 (Ink Black, 64 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 101,
+  "fields": {
+    "action_time": "2026-10-21T09:37:09.134Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "24",
+    "object_repr": "Apple iPhone 17 (Black, 256 GB)",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 102,
+  "fields": {
+    "action_time": "2026-10-21T09:37:17.404Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "23",
+    "object_repr": "Apple iPhone 17 (Lavender, 256 GB)",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 103,
+  "fields": {
+    "action_time": "2026-10-21T09:37:26.723Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "22",
+    "object_repr": "BOLTT EVO (Sky Blue, 64 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 104,
+  "fields": {
+    "action_time": "2026-10-21T09:37:43.580Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "21",
+    "object_repr": "OPPO K14 Plus 5G (Star White, 128 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 105,
+  "fields": {
+    "action_time": "2026-10-21T09:39:03.318Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "32",
+    "object_repr": "Samsung Galaxy S25 5G Snapdragon (Mint, 128 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 106,
+  "fields": {
+    "action_time": "2026-10-21T09:39:16.241Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "31",
+    "object_repr": "Samsung Galaxy S25 5G Snapdragon (Icyblue, 128 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 107,
+  "fields": {
+    "action_time": "2026-10-21T09:39:27.211Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "30",
+    "object_repr": "Samsung Galaxy A36 5G (Dark Blue, 256 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 108,
+  "fields": {
+    "action_time": "2026-10-21T10:06:06.628Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "32",
+    "object_repr": "Samsung Galaxy S25 5G Snapdragon (Mint, 128 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 109,
+  "fields": {
+    "action_time": "2026-10-21T10:06:17.268Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "31",
+    "object_repr": "Samsung Galaxy S25 5G Snapdragon (Icyblue, 128 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 110,
+  "fields": {
+    "action_time": "2026-10-21T10:07:16.578Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "26",
+    "object_repr": "Samsung Galaxy S25 5G Snapdragon (Navy, 128 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 111,
+  "fields": {
+    "action_time": "2026-10-21T10:07:30.634Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "39",
+    "object_repr": "vivo T5 Lite 44W 5G (Wave Blue, 128 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 112,
+  "fields": {
+    "action_time": "2026-10-21T10:07:40.922Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "38",
+    "object_repr": "vivo T5 Lite 44W 5G (Wave Blue, 128 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 113,
+  "fields": {
+    "action_time": "2026-10-21T10:07:45.286Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "38",
+    "object_repr": "vivo T5 Lite 44W 5G (Wave Blue, 128 GB)",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 114,
+  "fields": {
+    "action_time": "2026-10-21T10:07:56.196Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "mobiles"
+    ],
+    "object_id": "27",
+    "object_repr": "vivo T5 Lite 44W 5G (Twilight Shadow, 64 GB)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Mobile description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 115,
+  "fields": {
+    "action_time": "2026-10-21T10:14:01.277Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "60",
+    "object_repr": "Acer Aspire14 AMD Ryzen 3 3200U",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 116,
+  "fields": {
+    "action_time": "2026-10-21T10:14:25.454Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "59",
+    "object_repr": "HP 15 (i5 14th Gen) Intel Core 5 120U",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 117,
+  "fields": {
+    "action_time": "2026-10-21T10:14:35.893Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "58",
+    "object_repr": "MOTOROLA Motobook 60 Full Metal",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 118,
+  "fields": {
+    "action_time": "2026-10-21T10:14:45.182Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "57",
+    "object_repr": "ASUS ExpertBook P1 Intel Core 3 100U -",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 119,
+  "fields": {
+    "action_time": "2026-10-21T10:14:55.286Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "56",
+    "object_repr": "HP 15 Intel Core 5 120U - (24 GB/512 GB",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 120,
+  "fields": {
+    "action_time": "2026-10-21T10:15:03.116Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "55",
+    "object_repr": "MOTOROLA Motobook 60 Full Metal 2.8K",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 121,
+  "fields": {
+    "action_time": "2026-10-21T10:15:11.808Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "54",
+    "object_repr": "MSI Modern 14 AMD Ryzen 5 Hexa Core",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 122,
+  "fields": {
+    "action_time": "2026-10-21T10:15:22.396Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "53",
+    "object_repr": "GIGABYTE A16 Intel Core i5 13th Gen 13420",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 123,
+  "fields": {
+    "action_time": "2026-10-21T10:15:30.767Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "52",
+    "object_repr": "MSI Modern 14 AMD Ryzen 5 Hexa Core",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 124,
+  "fields": {
+    "action_time": "2026-10-21T10:15:39.087Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "51",
+    "object_repr": "MICROSOFT Surface Pro 12\" Core 8",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 125,
+  "fields": {
+    "action_time": "2026-10-21T10:15:47.898Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "50",
+    "object_repr": "DELL Alienware 15 AMD Ryzen 7 260 -",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 126,
+  "fields": {
+    "action_time": "2026-10-21T10:15:57.431Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "49",
+    "object_repr": "ASUS ExpertBook P1 with 1 Yr ADP (i5 1",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 127,
+  "fields": {
+    "action_time": "2026-10-21T10:16:06.366Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "48",
+    "object_repr": "Acer Chromebook MediaTek Kompanio",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 128,
+  "fields": {
+    "action_time": "2026-10-21T10:16:15.103Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "47",
+    "object_repr": "Lenovo 100e Chromebook Gen 4 MediaTek",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 129,
+  "fields": {
+    "action_time": "2026-10-21T10:16:24.829Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "46",
+    "object_repr": "ASUS Vivobook 14 (2025) with Office 2024",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\", \"Laptop description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 130,
+  "fields": {
+    "action_time": "2026-10-21T10:16:33.730Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "45",
+    "object_repr": "HP Victus Intel Core i5 13th Gen 13420 H - (",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 131,
+  "fields": {
+    "action_time": "2026-10-21T10:16:45.203Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "44",
+    "object_repr": "Acer Aspire 14 AMD Ryzen 3 3200U - (",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 132,
+  "fields": {
+    "action_time": "2026-10-21T10:16:54.839Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "43",
+    "object_repr": "Samsung Galaxy Book4 Metal Intel Core",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 133,
+  "fields": {
+    "action_time": "2026-10-21T10:17:03.127Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "42",
+    "object_repr": "ASUS ExpertBook P1 Intel Core 3 100U -",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 134,
+  "fields": {
+    "action_time": "2026-10-21T10:17:11.176Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "41",
+    "object_repr": "MOTOROLA Motobook 60 Full Metal",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 135,
+  "fields": {
+    "action_time": "2026-10-21T10:17:11.335Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "41",
+    "object_repr": "MOTOROLA Motobook 60 Full Metal",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 136,
+  "fields": {
+    "action_time": "2026-10-21T10:17:55.049Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "57",
+    "object_repr": "ASUS ExpertBook P1 Intel Core 3 100U -",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 137,
+  "fields": {
+    "action_time": "2026-10-21T10:18:08.473Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "52",
+    "object_repr": "MSI Modern 14 AMD Ryzen 5 Hexa Core",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 138,
+  "fields": {
+    "action_time": "2026-10-21T10:18:19.428Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "41",
+    "object_repr": "MOTOROLA Motobook 60 Full Metal",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 139,
+  "fields": {
+    "action_time": "2026-10-21T10:18:34.218Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "43",
+    "object_repr": "Samsung Galaxy Book4 Metal Intel Core",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 140,
+  "fields": {
+    "action_time": "2026-10-21T10:18:44.056Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "45",
+    "object_repr": "HP Victus Intel Core i5 13th Gen 13420 H - (",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 141,
+  "fields": {
+    "action_time": "2026-10-21T10:18:56.548Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "55",
+    "object_repr": "MOTOROLA Motobook 60 Full Metal 2.8K",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 142,
+  "fields": {
+    "action_time": "2026-10-21T10:19:05.015Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "53",
+    "object_repr": "GIGABYTE A16 Intel Core i5 13th Gen 13420",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 143,
+  "fields": {
+    "action_time": "2026-10-21T10:19:44.367Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "49",
+    "object_repr": "ASUS ExpertBook P1 with 1 Yr ADP (i5 1",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 144,
+  "fields": {
+    "action_time": "2026-10-21T10:19:51.506Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "45",
+    "object_repr": "HP Victus Intel Core i5 13th Gen 13420 H - (",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 145,
+  "fields": {
+    "action_time": "2026-10-21T10:20:18.799Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "44",
+    "object_repr": "Acer Aspire 14 AMD Ryzen 3 3200U - (",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 146,
+  "fields": {
+    "action_time": "2026-10-21T10:20:38.298Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "46",
+    "object_repr": "ASUS Vivobook 14 (2025) with Office 2024",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 147,
+  "fields": {
+    "action_time": "2026-10-21T10:21:05.201Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "50",
+    "object_repr": "DELL Alienware 15 AMD Ryzen 7 260 -",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 148,
+  "fields": {
+    "action_time": "2026-10-21T10:21:16.675Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "51",
+    "object_repr": "MICROSOFT Surface Pro 12\" Core 8",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 149,
+  "fields": {
+    "action_time": "2026-10-21T10:21:33.649Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "54",
+    "object_repr": "MSI Modern 14 AMD Ryzen 5 Hexa Core",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 150,
+  "fields": {
+    "action_time": "2026-10-21T10:22:21.786Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "59",
+    "object_repr": "HP 15 (i5 14th Gen) Intel Core 5 120U",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 151,
+  "fields": {
+    "action_time": "2026-10-21T10:22:40.980Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "47",
+    "object_repr": "Lenovo 100e Chromebook Gen 4 MediaTek",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 152,
+  "fields": {
+    "action_time": "2026-10-21T10:23:28.468Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "45",
+    "object_repr": "HP Victus Intel Core i5 13th Gen 13420 H - (",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 153,
+  "fields": {
+    "action_time": "2026-10-21T10:23:46.609Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "laptops"
+    ],
+    "object_id": "56",
+    "object_repr": "HP 15 Intel Core 5 120U - (24 GB/512 GB",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Laptop description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 154,
+  "fields": {
+    "action_time": "2026-10-22T07:23:43.068Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "20",
+    "object_repr": "Samsung 108 cm (43 inch) Full HD LED Smart Tizen TV 2026 Edition with Voice Assistance Remote Control ...",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 155,
+  "fields": {
+    "action_time": "2026-10-22T07:23:57.477Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "19",
+    "object_repr": "LG AI LB65 80 cm (32 inch) Full HD LED Smart WebOS TV 2026 Edition with Alpha5 AI Processor Gen9, HDR1...",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 156,
+  "fields": {
+    "action_time": "2026-10-22T07:24:17.953Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "18",
+    "object_repr": "LG 139 cm (55 inch) Ultra HD (4K) LED Smart WebOS TV 2026 Edition with NANO Detail Enhancer, HDR10 Pro...",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 157,
+  "fields": {
+    "action_time": "2026-10-22T07:24:27.873Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "17",
+    "object_repr": "LG 108 cm (43 inch) Ultra HD (4K) LED Smart WebOS TV 2026 Edition with NANO Detail Enhancer, HDR10 Pro...",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 158,
+  "fields": {
+    "action_time": "2026-10-22T07:24:52.568Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "13",
+    "object_repr": "Foxsky 109 cm (43 inch) Full HD LED Smart Android TV",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 159,
+  "fields": {
+    "action_time": "2026-10-22T07:25:21.880Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "8",
+    "object_repr": "LG 139 cm (55 inch) Ultra HD (4K) LED Smart WebOS TV 2026 Edition with NANO Detail Enhancer, HDR10 Pro...",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 160,
+  "fields": {
+    "action_time": "2026-10-22T07:25:50.996Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "3",
+    "object_repr": "XIAOMI A 80 cm (32 inch) HD Ready LED Smart Google TV with 200+ Free Channels | HDR 10 | Dolby Audio |...",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 161,
+  "fields": {
+    "action_time": "2026-10-22T07:26:55.624Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "20",
+    "object_repr": "Samsung 108 cm (43 inch) Full HD LED",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 162,
+  "fields": {
+    "action_time": "2026-10-22T07:27:03.643Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "19",
+    "object_repr": "LG AI LB65 80 cm (32 inch) Full HD LED",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 163,
+  "fields": {
+    "action_time": "2026-10-22T07:27:12.563Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "18",
+    "object_repr": "LG 139 cm (55 inch) Ultra HD (4K) LED",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 164,
+  "fields": {
+    "action_time": "2026-10-22T07:27:19.401Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "17",
+    "object_repr": "LG 108 cm (43 inch) Ultra HD (4K) LED",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 165,
+  "fields": {
+    "action_time": "2026-10-22T07:27:28.572Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "16",
+    "object_repr": "Samsung Crystal 4K Vision AI 108 cm",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 166,
+  "fields": {
+    "action_time": "2026-10-22T07:27:36.142Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "15",
+    "object_repr": "Samsung Crystal 4K Vision AI 138 cm",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 167,
+  "fields": {
+    "action_time": "2026-10-22T07:27:46.796Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "14",
+    "object_repr": "VW Spectra Series 109 cm (43 inch) QLED",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 168,
+  "fields": {
+    "action_time": "2026-10-22T07:28:03.621Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "11",
+    "object_repr": "Samsung Vision AI 108 cm (43 inch) Ultra",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 169,
+  "fields": {
+    "action_time": "2026-10-22T07:28:11.391Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "10",
+    "object_repr": "PHILIPS Frameless 108 cm (43 inch) Full HD",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 170,
+  "fields": {
+    "action_time": "2026-10-22T07:28:20.796Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "9",
+    "object_repr": "TCL P6L 138 cm (55 inch) Ultra HD (4K) LED",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 171,
+  "fields": {
+    "action_time": "2026-10-22T07:28:30.181Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "8",
+    "object_repr": "LG 139 cm (55 inch) Ultra HD (4K) LED Smart",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 172,
+  "fields": {
+    "action_time": "2026-10-22T07:28:39.070Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "5",
+    "object_repr": "Samsung Vision AI 138 cm (55 inch) Ultra",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 173,
+  "fields": {
+    "action_time": "2026-10-22T07:28:48.909Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "4",
+    "object_repr": "Samsung 108 cm (43 inch) Full HD LED",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 174,
+  "fields": {
+    "action_time": "2026-10-22T07:28:58.161Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "3",
+    "object_repr": "XIAOMI A 80 cm (32 inch) HD Ready LED",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 175,
+  "fields": {
+    "action_time": "2026-10-22T07:29:10.701Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "2",
+    "object_repr": "Samsung Crystal 4K Vision AI 138 cm",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 176,
+  "fields": {
+    "action_time": "2026-10-22T07:29:19.521Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "television"
+    ],
+    "object_id": "1",
+    "object_repr": "Samsung Crystal 4K Vision AI 108 cm",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Television name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 177,
+  "fields": {
+    "action_time": "2026-10-22T11:35:38.265Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "kitchen"
+    ],
+    "object_id": "2",
+    "object_repr": "Skystar Supreme Elegant Mixer Grinder & Spectra 1000 W Dry Iron Super Combo 750 W Mixer Grinder",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Kitchen description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 178,
+  "fields": {
+    "action_time": "2026-10-22T11:36:14.393Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "kitchen"
+    ],
+    "object_id": "8",
+    "object_repr": "Havok Black_Mixer_4Jar 750 W Juicer Mixer Grinder",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Kitchen description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 179,
+  "fields": {
+    "action_time": "2026-10-22T11:36:48.976Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "kitchen"
+    ],
+    "object_id": "15",
+    "object_repr": "Longway Powerful Motor for Grinding, Mixing, Juicing Up to 750 W Juicer Mixer Grinder",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Kitchen description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 180,
+  "fields": {
+    "action_time": "2026-10-22T11:53:14.196Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "kitchen"
+    ],
+    "object_id": "18",
+    "object_repr": "Voltas Beko by A Tata Product Powerful with",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Kitchen name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 181,
+  "fields": {
+    "action_time": "2026-10-22T11:53:34.754Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "kitchen"
+    ],
+    "object_id": "16",
+    "object_repr": "SUPERSTUD Blender Juicer Mixer Rechargeable",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Kitchen name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 182,
+  "fields": {
+    "action_time": "2026-10-22T11:53:50.128Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "kitchen"
+    ],
+    "object_id": "11",
+    "object_repr": "Kenstar AUREX 3J MG with Overload",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Kitchen name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 183,
+  "fields": {
+    "action_time": "2026-10-22T11:54:00.315Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "kitchen"
+    ],
+    "object_id": "3",
+    "object_repr": "Solara Cold Press Juicer Machine for Home,",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Kitchen name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 184,
+  "fields": {
+    "action_time": "2026-10-22T11:54:07.969Z",
+    "user": [
+      "venkatesh"
+    ],
+    "content_type": [
+      "APP",
+      "kitchen"
+    ],
+    "object_id": "2",
+    "object_repr": "Skystar Supreme Elegant Mixer Grinder & S",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Kitchen name\"]}}]"
+  }
+}
+]

@@ -31,7 +31,6 @@ models={
 
 }
 
-@login_required
 def add_to_wishlist(request, product_type, product_id):
     Whishlist.objects.get_or_create(
         user=request.user,
@@ -42,7 +41,7 @@ def add_to_wishlist(request, product_type, product_id):
     return redirect('view_wishlist')
 
 
-@login_required
+
 def view_wishlist(request):
     wishlist_items = Whishlist.objects.filter(user=request.user)
     data = []
@@ -66,7 +65,7 @@ def view_wishlist(request):
 
     return render(request, 'wishlist.html', {'data': data})
 
-@login_required
+
 def remove_from_wishlist(request, wishlist_id):
     item = get_object_or_404(
         Whishlist,
@@ -94,7 +93,7 @@ def remove_from_wishlist(request, wishlist_id):
 
 
 
-@login_required
+
 def add_cart(request,product_id,product_type):
 
     cart_data=AddToCart.objects.filter(user=request.user,product_id=product_id,product_type=product_type).first()
@@ -110,7 +109,7 @@ def add_cart(request,product_id,product_type):
 
 
 
-@login_required
+
 
 def view_cart(request):
     data=[]
@@ -135,7 +134,7 @@ def view_cart(request):
 
 
 
-@login_required
+
 def increase_quantity(request,cart_id):
     item=get_object_or_404(AddToCart,id=cart_id,user=request.user)
     item.product_quantity+=1
@@ -143,7 +142,6 @@ def increase_quantity(request,cart_id):
     return redirect('view_cart')
 
 
-@login_required
 def decrease_quantity(request,cart_id):
     item=get_object_or_404(AddToCart,id=cart_id,user=request.user)
 

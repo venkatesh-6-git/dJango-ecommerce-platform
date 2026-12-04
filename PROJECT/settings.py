@@ -76,6 +76,37 @@ TEMPLATES = [
 WSGI_APPLICATION = 'PROJECT.wsgi.application'
 
 
+
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': os.environ.get('NEON_DB_NAME'),
+        'USER': os.environ.get('NEON_DB_USER'),
+        'PASSWORD': os.environ.get('NEON_DB_PASSWORD'),
+        'HOST': os.environ.get('NEON_DB_HOST'),
+        'PORT': os.environ.get('NEON_DB_PORT', '5432'),
+        'OPTIONS': {
+            'sslmode': 'require',
+        },
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Database
 # https://docs.djangoproject.com/en/6.1/ref/settings/#databases
 
@@ -84,22 +115,22 @@ WSGI_APPLICATION = 'PROJECT.wsgi.application'
 #         'ENGINE': 'django.db.backends.sqlite3',
 #         'NAME': BASE_DIR / 'db.sqlite3',
 #     }
+# # }
+# DATABASES = {
+#     'default': {
+#         'ENGINE': 'django.db.backends.mysql',
+#         'NAME': os.environ.get('DB_NAME'),
+#         'USER': os.environ.get('DB_USER'),
+#         'PASSWORD': os.environ.get('DB_PASSWORD'),
+#         'HOST': os.environ.get('DB_HOST'),
+#         'PORT': os.environ.get('DB_PORT', '3306'),
+#         'OPTIONS': {
+#     'ssl': {
+#         'ca': BASE_DIR / 'certificates' / 'ca.pem'
+#     },
+# },
+#     }
 # }
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.mysql',
-        'NAME': os.environ.get('DB_NAME'),
-        'USER': os.environ.get('DB_USER'),
-        'PASSWORD': os.environ.get('DB_PASSWORD'),
-        'HOST': os.environ.get('DB_HOST'),
-        'PORT': os.environ.get('DB_PORT', '3306'),
-        'OPTIONS': {
-    'ssl': {
-        'ca': BASE_DIR / 'certificates' / 'ca.pem'
-    },
-},
-    }
-}
   
 # Password validation
 # https://docs.djangoproject.com/en/6.1/ref/settings/#auth-password-validators
